@@ -6,6 +6,8 @@ Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.ins
 
 **Preprint** · [DOI 10.5281/zenodo.25247847](https://doi.org/10.5281/zenodo.25247847) · [Source release v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/tree/v2026.12.16) · [Exploratory analysis](exploratory/) · [Offline HTML](paper/gnn-domain-replication-design.html)
 
+For software citations, use the [GNN release index](https://github.com/ActiveInferenceInstitute/.github/blob/main/standards/gnn-releases.md) and the [core archive](https://doi.org/10.5281/zenodo.25306355). For an exact replay, follow the original engine revisions recorded with each result. The calendar date groups releases and does not override those pins.
+
 ## Priced and delayed overlap audits
 
 When is an overlap audit worth buying before selecting a replication source?
