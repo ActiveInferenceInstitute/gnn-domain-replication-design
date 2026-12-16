@@ -1,0 +1,150 @@
+{
+  "primary": {
+    "phases": {
+      "mechanism": {
+        "break_even": null,
+        "deletion": {
+          "count": 3,
+          "excess": "0",
+          "removed": "34857861115847637/9007199254740992",
+          "status": "erasable",
+          "survives": 2,
+          "threshold": "11619287038615879/9007199254740992",
+          "total": "775339711848104865/288230376151711744",
+          "witness_sha256": "95752d9b3e60b2c13057196a41dd85ab38e19e15d971113b1bc99d7e3f1592d0"
+        },
+        "gain": "-775339711848104865/147573952589676412928",
+        "recovery": "71029024727468331/9223372036854775808",
+        "recovery_deletion": {
+          "count": 11,
+          "excess": "0",
+          "removed": "148703613496098859/36028797018963968",
+          "status": "erasable",
+          "survives": 10,
+          "threshold": "13518510317827169/36028797018963968",
+          "total": "71029024727468331/18014398509481984",
+          "witness_sha256": "dbfbe4107844234381a1211440109cda66a40d5f06342172390d723f8230c4fd"
+        },
+        "regime": "baseline",
+        "theorem": "StudyMargins.replication_design_primary_mechanism"
+      },
+      "restored": {
+        "break_even": null,
+        "deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "gain": "0",
+        "recovery": "0",
+        "recovery_deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "regime": "tie",
+        "theorem": "StudyMargins.replication_design_primary_restored"
+      },
+      "stress": {
+        "break_even": null,
+        "deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "gain": "0",
+        "recovery": "0",
+        "recovery_deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "regime": "tie",
+        "theorem": "StudyMargins.replication_design_primary_stress"
+      }
+    },
+    "question": "When is an overlap audit worth buying before selecting a replication source?",
+    "recovery": "Brier loss on the sign of the true deployment effect.",
+    "study": "02.primary",
+    "unit": "net deployment utility per funding decision"
+  },
+  "second": {
+    "phases": {
+      "mechanism": {
+        "break_even": null,
+        "deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "gain": "0",
+        "recovery": "-442699837/309485009821345068724781056",
+        "recovery_deletion": {
+          "count": 3,
+          "excess": "3/18014398509481984",
+          "removed": "15/18014398509481984",
+          "status": "erasable",
+          "survives": 2,
+          "threshold": "1/4503599627370496",
+          "total": "442699837/604462909807314587353088",
+          "witness_sha256": "fbdda339a031d2f553a850045e36b2e1d589ce0a9541631718bce7a5beec2fb0"
+        },
+        "regime": "recovery-only",
+        "theorem": "StudyMargins.replication_design_second_mechanism"
+      },
+      "restored": {
+        "break_even": null,
+        "deletion": {
+          "count": 13,
+          "excess": "0",
+          "removed": "99529551764887959/9007199254740992",
+          "status": "erasable",
+          "survives": 12,
+          "threshold": "7656119366529843/9007199254740992",
+          "total": "98178471876676815/9007199254740992",
+          "witness_sha256": "125f218b456f77910be3932e9d30d9e970eb46122852f7caeaf74ede8d7202a1"
+        },
+        "gain": "-98178471876676815/4611686018427387904",
+        "recovery": "6786005319847857856662727/618970019642690137449562112",
+        "recovery_deletion": {
+          "count": 16,
+          "excess": "1969697804933588647/1152921504606846976",
+          "removed": "6741360864642371239/1152921504606846976",
+          "status": "erasable",
+          "survives": 15,
+          "threshold": "2329913603373429/9007199254740992",
+          "total": "6786005319847857856662727/1208925819614629174706176",
+          "witness_sha256": "22ac4988c53b5a17efd53379b5f48735889c75fe1e96e6738b870e7218e0ff7b"
+        },
+        "regime": "baseline",
+        "theorem": "StudyMargins.replication_design_second_restored"
+      },
+      "stress": {
+        "break_even": null,
+        "deletion": {
+          "count": 201,
+          "excess": "0",
+          "removed": "520503526933345035/2251799813685248",
+          "status": "erasable",
+          "survives": 200,
+          "threshold": "2589569785738035/2251799813685248",
+          "total": "2077060148143272585/9007199254740992",
+          "witness_sha256": "cb40b368f2703617bb8b25b050f9d61f0f31f2ead71f8b2389b1ae6979cda2c5"
+        },
+        "gain": "2077060148143272585/4611686018427387904",
+        "recovery": "-175475412552143696893273593/618970019642690137449562112",
+        "recovery_deletion": {
+          "count": 206,
+          "excess": "82276107060802158029225/1180591620717411303424",
+          "removed": "171459582614974626646233/1180591620717411303424",
+          "status": "erasable",
+          "survives": 205,
+          "threshold": "54116186622677468821/147573952589676412928",
+          "total": "175475412552143696893273593/1208925819614629174706176",
+          "witness_sha256": "4af4635c2fe3176abdc1696b158fd41e050e90a48882211164d295837f1e7065"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.replication_design_second_stress"
+      }
+    },
+    "question": "Does modeling the disclosure pattern of registered sites improve generalization decisions?",
+    "recovery": "Brier loss for the sign of the population effect.",
+    "study": "02.second",
+    "unit": "net deployment utility per multisite replication"
+  }
+}
