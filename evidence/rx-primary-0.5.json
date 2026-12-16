@@ -1,0 +1,71 @@
+{
+  "backend": "rxinfer",
+  "input_sha256": "4cf81d95d3da6d4211817eb89b6dd40bc6c9e376e81e2c09bc40115d27f45ea0",
+  "ledger": "2c8df9dae22294c22d7863922fa08f9cb08f7549c1b0dc8bc30eea64bd5b5905",
+  "prior": 0.5,
+  "project": "89e5eee20824ea346a798c375b3d54b9e1b5b2d37303c3a828a37a51dbca449a",
+  "result": {
+    "filters": [],
+    "results": [
+      {
+        "conditional": [
+          69.5,
+          32.5
+        ],
+        "decisive": [
+          101.5,
+          411.5
+        ],
+        "phase": "mechanism",
+        "predictive": [
+          0.13481347704773916,
+          0.8021442495126706,
+          0.06304227343959025
+        ],
+        "study": "02.primary"
+      },
+      {
+        "conditional": [
+          0.5,
+          0.5
+        ],
+        "decisive": [
+          0.5,
+          512.5
+        ],
+        "phase": "restored",
+        "predictive": [
+          0.0004873294346978557,
+          0.9990253411306043,
+          0.0004873294346978557
+        ],
+        "study": "02.primary"
+      },
+      {
+        "conditional": [
+          0.5,
+          0.5
+        ],
+        "decisive": [
+          0.5,
+          512.5
+        ],
+        "phase": "stress",
+        "predictive": [
+          0.0004873294346978557,
+          0.9990253411306043,
+          0.0004873294346978557
+        ],
+        "study": "02.primary"
+      }
+    ],
+    "runtime": {
+      "JSON": "1.13.4",
+      "RxInfer": "6.2.0",
+      "julia": "1.13.4"
+    }
+  },
+  "sample": "registered",
+  "study": "02.primary",
+  "worker": "3ed9b44d7d41f488ea6dfc5ababdac5010cc95e0596448146a01894e7c414bf1"
+}

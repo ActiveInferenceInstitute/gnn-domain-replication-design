@@ -136,3 +136,53 @@ A registry study could draw a random audit sample of missing reports and obtain 
 Stress changed the mean gain by 0.349 (paired SE 0.02795). Both policies returned identical outputs under the mechanism. In stress the posterior or the decision differed in 511 worlds, including 218 changes in deployment. The recovery endpoint was Brier loss for the sign of the population effect. Its proposed-minus-comparator contrast was -1.437e-18 under the mechanism and -0.2293 under stress.
 
 Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.3549 to 0.3544.
+
+# Prospective replication and sensitivity
+
+We committed each protocol and the executable scoring rules to the public repository before drawing any labels for this replication. We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value. It shares that label and contributes no extra independent observation.
+
+The primary estimate is the mean gain under stress. A positive gain favors the proposed policy in the study’s own units. Write $g_i(s)$ for the signed gain on label $i$ in setting $s$. If $r$ restores a single factor of the stress setting $s$, the paired sensitivity estimate and its Monte Carlo standard error are
+
+$$
+d_i = g_i(r)-g_i(s), \qquad
+\bar d=\frac{1}{n}\sum_i d_i, \qquad
+\mathrm{SE}(\bar d)=\sqrt{\frac{\sum_i(d_i-\bar d)^2}{n(n-1)}}.
+$$ {#eq:pairedrestore}
+
+The effect in [@eq:pairedrestore] measures how the policy comparison changes. A positive value can arise even when both policies deteriorate. Parentheses below give paired standard errors. A tie means equal utility on one label. The last column counts ties on which the full reference outputs differ, including differences in reported probabilities.
+
+## Priced and delayed overlap audits
+
+Can quicker audit delivery alter the allocation even with audit fees fixed? The diagnostic changes `audit_delay` from 3 to 1. We measure gain in net deployment utility per funding decision.
+
+| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
+|:---|---:|---:|---:|---:|---:|
+| Mechanism | −0.005254 (0.01396) | 69 | 411 | 32 | 175 |
+| Stress | 0 (0) | 0 | 512 | 0 | 0 |
+| Restored | 0 (0) | 0 | 512 | 0 | 0 |
+
+Stress minus mechanism was 0.005254 (0.01396). Restoration minus stress was 0 (0). The recovery endpoint was brier loss on the sign of the true deployment effect. Its stress difference, proposed minus baseline, was 0 (0).
+
+The stress sample gave no evidence that pricing the audit affected terminal utility. Shortening the delay alone left every score tied. With price and overlap still at their stressed values, this comparison cannot attribute the tie to the delivery deadline.
+
+**Decision boundary.** For a fixed source and a feasible final audit with two deployment actions, buying the audit strictly improves optimal expected utility exactly when each fixed action’s total regret across reports exceeds the audit fee. This comparison holds later purchase options fixed.
+
+## Registry-aware multisite replication
+
+Does visibility of negative findings improve recovery when the decision rule still expects selective disclosure? The diagnostic changes `publish_negative` from 0.13 to 0.9. We measure gain in net deployment utility per multisite replication.
+
+| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
+|:---|---:|---:|---:|---:|---:|
+| Mechanism | 0 (0) | 0 | 512 | 0 | 369 |
+| Stress | 0.4504 (0.02791) | 219 | 268 | 25 | 268 |
+| Restored | −0.02129 (0.01066) | 9 | 478 | 25 | 452 |
+
+Stress minus mechanism was 0.4504 (0.02791). Restoration minus stress was −0.4717 (0.02776). The recovery endpoint was brier loss for the sign of the population effect. Its stress difference, proposed minus baseline, was −0.2835 (0.01705).
+
+The registry model benefited when negative results were hardest to see. Restoring their reporting rate while retaining the policy assumptions removed that advantage. A more complete registry can expose a misspecified selection model.
+
+**Decision boundary.** Within one disclosure track, a missing result is more likely under a negative effect than a positive effect if positive findings are more common under the positive effect and more likely to be published. Equal reporting rates erase this evidence.
+
+## Limits of the comparison
+
+The two studies use different labels. The three settings within a study reuse labels, and the paired errors preserve this dependence. The restoration changes one parameter at the stressed values of all others. Its effect can differ at another point in the model. The Lean results establish conditional statements. The matching executable checks test their boundaries on constructed examples. Neither step establishes that the assumed data-generating process holds in the field.
