@@ -1,0 +1,4 @@
+{
+  "factor": "publish_negative",
+  "question": "Does visibility of negative findings improve recovery when the decision rule still expects selective disclosure?"
+}
