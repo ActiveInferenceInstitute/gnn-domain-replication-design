@@ -15,6 +15,883 @@
     20480,
     40
   ],
+  "exploratory_sources": {
+    "exploratory/margins.json": {
+      "data": {
+        "primary": {
+          "phases": {
+            "mechanism": {
+              "break_even": null,
+              "deletion": {
+                "count": 3,
+                "excess": "0",
+                "removed": "34857861115847637/9007199254740992",
+                "status": "erasable",
+                "survives": 2,
+                "threshold": "11619287038615879/9007199254740992",
+                "total": "775339711848104865/288230376151711744",
+                "witness_sha256": "95752d9b3e60b2c13057196a41dd85ab38e19e15d971113b1bc99d7e3f1592d0"
+              },
+              "gain": "-775339711848104865/147573952589676412928",
+              "recovery": "71029024727468331/9223372036854775808",
+              "recovery_deletion": {
+                "count": 11,
+                "excess": "0",
+                "removed": "148703613496098859/36028797018963968",
+                "status": "erasable",
+                "survives": 10,
+                "threshold": "13518510317827169/36028797018963968",
+                "total": "71029024727468331/18014398509481984",
+                "witness_sha256": "dbfbe4107844234381a1211440109cda66a40d5f06342172390d723f8230c4fd"
+              },
+              "regime": "baseline",
+              "theorem": "StudyMargins.replication_design_primary_mechanism"
+            },
+            "restored": {
+              "break_even": null,
+              "deletion": {
+                "count": 0,
+                "status": "tied"
+              },
+              "gain": "0",
+              "recovery": "0",
+              "recovery_deletion": {
+                "count": 0,
+                "status": "tied"
+              },
+              "regime": "tie",
+              "theorem": "StudyMargins.replication_design_primary_restored"
+            },
+            "stress": {
+              "break_even": null,
+              "deletion": {
+                "count": 0,
+                "status": "tied"
+              },
+              "gain": "0",
+              "recovery": "0",
+              "recovery_deletion": {
+                "count": 0,
+                "status": "tied"
+              },
+              "regime": "tie",
+              "theorem": "StudyMargins.replication_design_primary_stress"
+            }
+          },
+          "question": "When is an overlap audit worth buying before selecting a replication source?",
+          "recovery": "Brier loss on the sign of the true deployment effect.",
+          "study": "02.primary",
+          "unit": "net deployment utility per funding decision"
+        },
+        "second": {
+          "phases": {
+            "mechanism": {
+              "break_even": null,
+              "deletion": {
+                "count": 0,
+                "status": "tied"
+              },
+              "gain": "0",
+              "recovery": "-442699837/309485009821345068724781056",
+              "recovery_deletion": {
+                "count": 3,
+                "excess": "3/18014398509481984",
+                "removed": "15/18014398509481984",
+                "status": "erasable",
+                "survives": 2,
+                "threshold": "1/4503599627370496",
+                "total": "442699837/604462909807314587353088",
+                "witness_sha256": "fbdda339a031d2f553a850045e36b2e1d589ce0a9541631718bce7a5beec2fb0"
+              },
+              "regime": "recovery-only",
+              "theorem": "StudyMargins.replication_design_second_mechanism"
+            },
+            "restored": {
+              "break_even": null,
+              "deletion": {
+                "count": 13,
+                "excess": "0",
+                "removed": "99529551764887959/9007199254740992",
+                "status": "erasable",
+                "survives": 12,
+                "threshold": "7656119366529843/9007199254740992",
+                "total": "98178471876676815/9007199254740992",
+                "witness_sha256": "125f218b456f77910be3932e9d30d9e970eb46122852f7caeaf74ede8d7202a1"
+              },
+              "gain": "-98178471876676815/4611686018427387904",
+              "recovery": "6786005319847857856662727/618970019642690137449562112",
+              "recovery_deletion": {
+                "count": 16,
+                "excess": "1969697804933588647/1152921504606846976",
+                "removed": "6741360864642371239/1152921504606846976",
+                "status": "erasable",
+                "survives": 15,
+                "threshold": "2329913603373429/9007199254740992",
+                "total": "6786005319847857856662727/1208925819614629174706176",
+                "witness_sha256": "22ac4988c53b5a17efd53379b5f48735889c75fe1e96e6738b870e7218e0ff7b"
+              },
+              "regime": "baseline",
+              "theorem": "StudyMargins.replication_design_second_restored"
+            },
+            "stress": {
+              "break_even": null,
+              "deletion": {
+                "count": 201,
+                "excess": "0",
+                "removed": "520503526933345035/2251799813685248",
+                "status": "erasable",
+                "survives": 200,
+                "threshold": "2589569785738035/2251799813685248",
+                "total": "2077060148143272585/9007199254740992",
+                "witness_sha256": "cb40b368f2703617bb8b25b050f9d61f0f31f2ead71f8b2389b1ae6979cda2c5"
+              },
+              "gain": "2077060148143272585/4611686018427387904",
+              "recovery": "-175475412552143696893273593/618970019642690137449562112",
+              "recovery_deletion": {
+                "count": 206,
+                "excess": "82276107060802158029225/1180591620717411303424",
+                "removed": "171459582614974626646233/1180591620717411303424",
+                "status": "erasable",
+                "survives": 205,
+                "threshold": "54116186622677468821/147573952589676412928",
+                "total": "175475412552143696893273593/1208925819614629174706176",
+                "witness_sha256": "4af4635c2fe3176abdc1696b158fd41e050e90a48882211164d295837f1e7065"
+              },
+              "regime": "proposal",
+              "theorem": "StudyMargins.replication_design_second_stress"
+            }
+          },
+          "question": "Does modeling the disclosure pattern of registered sites improve generalization decisions?",
+          "recovery": "Brier loss for the sign of the population effect.",
+          "study": "02.second",
+          "unit": "net deployment utility per multisite replication"
+        }
+      },
+      "sha256": "9a8ec34be4eee8f7b73e43f35a7cec3fabf2ab44e096d93c9fc8e606fac4afbf"
+    },
+    "exploratory/primary.json": {
+      "data": {
+        "arms": [
+          "fixed_source",
+          "priced_audit"
+        ],
+        "cells": [
+          {
+            "arms_differ": 0,
+            "between_contexts": null,
+            "context": 0.07,
+            "decisive": 0,
+            "finite_support": {
+              "gain": 0.0,
+              "law": "weighted_population",
+              "paths": 64,
+              "utility": {
+                "fixed_source": 0.0106,
+                "priced_audit": 0.0106
+              }
+            },
+            "gain": [
+              0.0,
+              0.0
+            ],
+            "rows_sha256": "bc503669b147b6fe4060af727b663df49c1c7305fcf5c6443b226feac65ce44e",
+            "value": 3,
+            "within_context": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "arms_differ": 0,
+            "between_contexts": null,
+            "context": 0.07,
+            "decisive": 0,
+            "finite_support": {
+              "gain": 0.0,
+              "law": "weighted_population",
+              "paths": 64,
+              "utility": {
+                "fixed_source": 0.0106,
+                "priced_audit": 0.0106
+              }
+            },
+            "gain": [
+              0.0,
+              0.0
+            ],
+            "rows_sha256": "bc503669b147b6fe4060af727b663df49c1c7305fcf5c6443b226feac65ce44e",
+            "value": 2,
+            "within_context": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "arms_differ": 0,
+            "between_contexts": null,
+            "context": 0.07,
+            "decisive": 0,
+            "finite_support": {
+              "gain": 0.0,
+              "law": "weighted_population",
+              "paths": 64,
+              "utility": {
+                "fixed_source": 0.0106,
+                "priced_audit": 0.0106
+              }
+            },
+            "gain": [
+              0.0,
+              0.0
+            ],
+            "rows_sha256": "bc503669b147b6fe4060af727b663df49c1c7305fcf5c6443b226feac65ce44e",
+            "value": 1,
+            "within_context": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "arms_differ": 0,
+            "between_contexts": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            },
+            "context": 0.0,
+            "decisive": 0,
+            "finite_support": {
+              "gain": 0.0,
+              "law": "weighted_population",
+              "paths": 64,
+              "utility": {
+                "fixed_source": 0.0106,
+                "priced_audit": 0.0106
+              }
+            },
+            "gain": [
+              0.0,
+              0.0
+            ],
+            "rows_sha256": "bc503669b147b6fe4060af727b663df49c1c7305fcf5c6443b226feac65ce44e",
+            "value": 3,
+            "within_context": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "arms_differ": 0,
+            "between_contexts": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            },
+            "context": 0.0,
+            "decisive": 0,
+            "finite_support": {
+              "gain": 0.0,
+              "law": "weighted_population",
+              "paths": 64,
+              "utility": {
+                "fixed_source": 0.0106,
+                "priced_audit": 0.0106
+              }
+            },
+            "gain": [
+              0.0,
+              0.0
+            ],
+            "rows_sha256": "bc503669b147b6fe4060af727b663df49c1c7305fcf5c6443b226feac65ce44e",
+            "value": 2,
+            "within_context": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "arms_differ": 270,
+            "between_contexts": {
+              "changed": {
+                "gain": 48,
+                "observation": 0,
+                "output": 270,
+                "output_without_score": 222,
+                "score": 48,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0021093749999999984,
+                0.007020324566555558
+              ]
+            },
+            "context": 0.0,
+            "decisive": 48,
+            "finite_support": {
+              "gain": 0.0031140000000000004,
+              "law": "weighted_population",
+              "paths": 64,
+              "utility": {
+                "fixed_source": 0.0106,
+                "priced_audit": 0.013714
+              }
+            },
+            "gain": [
+              0.0021093749999999984,
+              0.007020324566555558
+            ],
+            "rows_sha256": "1e494f0dfc4cbc7d889bbcb53de4b25a7f6baec5288a1bad1670021eb0395f8c",
+            "value": 1,
+            "within_context": {
+              "changed": {
+                "gain": 48,
+                "observation": 0,
+                "output": 270,
+                "output_without_score": 222,
+                "score": 48,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0021093749999999984,
+                0.007020324566555558
+              ]
+            }
+          }
+        ],
+        "contexts": [
+          0.07,
+          0.0
+        ],
+        "direction": "max",
+        "exploratory": true,
+        "factor": "audit_delay",
+        "interaction": [
+          0.0021093749999999984,
+          0.007020324566555558
+        ],
+        "labels": "c1c16142262a117344413d0d45d4b2f18981cfb0582e997140b1ebab35a10b49",
+        "levels": [
+          3,
+          2,
+          1
+        ],
+        "n": 512,
+        "nuisance": "audit_price",
+        "protocol": "d754d5e02fdfd8f3cbecb8cd559a950583dbd0d69e59108681a9b713647f86ba",
+        "question": "Does faster audit delivery matter when the audit is free?",
+        "registration": "f21352b7209b25cf91e3cee13b689bf44a4ce964",
+        "schema": "gnn-exploratory-sensitivity/v1",
+        "smoke": false,
+        "study": "02.primary",
+        "unit": "net deployment utility per funding decision"
+      },
+      "sha256": "75d6ec45f5a67df8bb1dbc7ba584bd495c235c427e3668af131e425de4bf64da"
+    },
+    "exploratory/second.json": {
+      "data": {
+        "arms": [
+          "available_site_only",
+          "registry_likelihood"
+        ],
+        "cells": [
+          {
+            "arms_differ": 512,
+            "between_contexts": null,
+            "context": 0.3,
+            "decisive": 244,
+            "gain": [
+              0.450390625,
+              0.027911844597059324
+            ],
+            "rows_sha256": "aea9b7d1f8a856a90af379c7bc20f1db34202686cfdf5cad3046737358c877bc",
+            "value": 0.13,
+            "within_context": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "arms_differ": 510,
+            "between_contexts": null,
+            "context": 0.3,
+            "decisive": 164,
+            "gain": [
+              0.255078125,
+              0.02520227587323755
+            ],
+            "rows_sha256": "335dbb0b6d423ba8174da5ebcc25b6e6fae3fb87e002b19143000725cd3d4960",
+            "value": 0.3225,
+            "within_context": {
+              "changed": {
+                "gain": 94,
+                "observation": 379,
+                "output": 379,
+                "output_without_score": 285,
+                "score": 94,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 454
+              },
+              "delta": [
+                -0.19531249999999997,
+                0.019665724686213647
+              ]
+            }
+          },
+          {
+            "arms_differ": 507,
+            "between_contexts": null,
+            "context": 0.3,
+            "decisive": 101,
+            "gain": [
+              0.09013671874999998,
+              0.020356102572165892
+            ],
+            "rows_sha256": "a4b9fb9c21f8ce2fe79b8673105084c3c5f4edf9bd9fa57c89bbf62667de0c4d",
+            "value": 0.515,
+            "within_context": {
+              "changed": {
+                "gain": 179,
+                "observation": 479,
+                "output": 479,
+                "output_without_score": 300,
+                "score": 179,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 501
+              },
+              "delta": [
+                -0.36025390625,
+                0.024689134630928276
+              ]
+            }
+          },
+          {
+            "arms_differ": 499,
+            "between_contexts": null,
+            "context": 0.3,
+            "decisive": 63,
+            "gain": [
+              0.004785156249999997,
+              0.015431876016599814
+            ],
+            "rows_sha256": "43f1120d12705d96f4293fbf434bcccfa02d4a5fe2aa30941ef29ec7ccd3e60e",
+            "value": 0.7075,
+            "within_context": {
+              "changed": {
+                "gain": 231,
+                "observation": 500,
+                "output": 500,
+                "output_without_score": 267,
+                "score": 233,
+                "score_without_gain": 2,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 504
+              },
+              "delta": [
+                -0.44560546874999996,
+                0.026651124336331333
+              ]
+            }
+          },
+          {
+            "arms_differ": 486,
+            "between_contexts": null,
+            "context": 0.3,
+            "decisive": 34,
+            "gain": [
+              -0.0212890625,
+              0.010660401556055129
+            ],
+            "rows_sha256": "ecd88bade9f28bb4dc9d0749397c1f6878216bd6d81838ad28ac21a43290f1cb",
+            "value": 0.9,
+            "within_context": {
+              "changed": {
+                "gain": 254,
+                "observation": 504,
+                "output": 504,
+                "output_without_score": 240,
+                "score": 264,
+                "score_without_gain": 10,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 509
+              },
+              "delta": [
+                -0.47167968749999994,
+                0.02775904523780466
+              ]
+            }
+          },
+          {
+            "arms_differ": 510,
+            "between_contexts": {
+              "changed": {
+                "gain": 193,
+                "observation": 0,
+                "output": 511,
+                "output_without_score": 318,
+                "score": 193,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                -0.33974609375,
+                0.02635628606713536
+              ]
+            },
+            "context": 0.9,
+            "decisive": 51,
+            "gain": [
+              0.11064453125,
+              0.015216590951969021
+            ],
+            "rows_sha256": "b18107f1321cb508a36bcace4e2a36041731f944fc3b263e2c737d257b9e766f",
+            "value": 0.13,
+            "within_context": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "arms_differ": 506,
+            "between_contexts": {
+              "changed": {
+                "gain": 127,
+                "observation": 0,
+                "output": 509,
+                "output_without_score": 382,
+                "score": 127,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                -0.17587890625,
+                0.022742328549960996
+              ]
+            },
+            "context": 0.9,
+            "decisive": 37,
+            "gain": [
+              0.07919921875,
+              0.01313239058992831
+            ],
+            "rows_sha256": "063832a62b2b2b14fe8abcbf775135cad877a6bdec141163fb19e39ac8228ec2",
+            "value": 0.3225,
+            "within_context": {
+              "changed": {
+                "gain": 76,
+                "observation": 379,
+                "output": 379,
+                "output_without_score": 261,
+                "score": 118,
+                "score_without_gain": 42,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 454
+              },
+              "delta": [
+                -0.031445312499999996,
+                0.019433062193257154
+              ]
+            }
+          },
+          {
+            "arms_differ": 500,
+            "between_contexts": {
+              "changed": {
+                "gain": 84,
+                "observation": 0,
+                "output": 507,
+                "output_without_score": 423,
+                "score": 84,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                -0.055859374999999996,
+                0.018453338651493692
+              ]
+            },
+            "context": 0.9,
+            "decisive": 17,
+            "gain": [
+              0.034277343749999994,
+              0.009018823706710793
+            ],
+            "rows_sha256": "88c66b64dd89ed8a5cc47511cedff50a46ce29cff61d52e60d89b82f284bceb6",
+            "value": 0.515,
+            "within_context": {
+              "changed": {
+                "gain": 68,
+                "observation": 479,
+                "output": 479,
+                "output_without_score": 301,
+                "score": 178,
+                "score_without_gain": 110,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 501
+              },
+              "delta": [
+                -0.07636718749999999,
+                0.018103249966267762
+              ]
+            }
+          },
+          {
+            "arms_differ": 485,
+            "between_contexts": {
+              "changed": {
+                "gain": 51,
+                "observation": 0,
+                "output": 503,
+                "output_without_score": 452,
+                "score": 51,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0026367187500000023,
+                0.013747100470066994
+              ]
+            },
+            "context": 0.9,
+            "decisive": 12,
+            "gain": [
+              0.007421874999999999,
+              0.007005957001426732
+            ],
+            "rows_sha256": "ea7911e0fc7055a7dd63a457b4548bee369fd8a1105bcdc5e62b2e9e8f193de3",
+            "value": 0.7075,
+            "within_context": {
+              "changed": {
+                "gain": 63,
+                "observation": 500,
+                "output": 500,
+                "output_without_score": 280,
+                "score": 220,
+                "score_without_gain": 157,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 504
+              },
+              "delta": [
+                -0.10322265624999999,
+                0.016847614790165315
+              ]
+            }
+          },
+          {
+            "arms_differ": 474,
+            "between_contexts": {
+              "changed": {
+                "gain": 31,
+                "observation": 0,
+                "output": 493,
+                "output_without_score": 462,
+                "score": 31,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.02412109375,
+                0.010026034117479377
+              ]
+            },
+            "context": 0.9,
+            "decisive": 3,
+            "gain": [
+              0.0028320312499999995,
+              0.003585447875878811
+            ],
+            "rows_sha256": "0cb265d48677c3dcd87f1053beede51cdf8c5fee3c1c6b66855338738c2fd954",
+            "value": 0.9,
+            "within_context": {
+              "changed": {
+                "gain": 54,
+                "observation": 504,
+                "output": 504,
+                "output_without_score": 259,
+                "score": 245,
+                "score_without_gain": 191,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 509
+              },
+              "delta": [
+                -0.10781249999999999,
+                0.015672475574820537
+              ]
+            }
+          }
+        ],
+        "contexts": [
+          0.3,
+          0.9
+        ],
+        "direction": "max",
+        "exploratory": true,
+        "factor": "publish_negative",
+        "interaction": [
+          0.36386718749999997,
+          0.02615341229231811
+        ],
+        "labels": "482db4d83e4da4b396c7b712851f1411ec1155d4e0b66607afd2959270061507",
+        "levels": [
+          0.13,
+          0.3225,
+          0.515,
+          0.7075,
+          0.9
+        ],
+        "n": 512,
+        "nuisance": "policy_publish_negative",
+        "protocol": "00259a7618e005f663eccc8d0536c7bcb344b2617cb46de999d70dd5a6bfd683",
+        "question": "Does a policy assuming nearly complete disclosure survive selective reporting?",
+        "registration": "f21352b7209b25cf91e3cee13b689bf44a4ce964",
+        "schema": "gnn-exploratory-sensitivity/v1",
+        "smoke": false,
+        "study": "02.second",
+        "unit": "net deployment utility per multisite replication"
+      },
+      "sha256": "5bb56b6fe1658b38c3c7e6efe80e35702b88db635681bbbe48c326f6aa61ba71"
+    }
+  },
   "extension_summary": {
     "last_read_margin_exponent": -14
   },
@@ -16416,6 +17293,20 @@
       "stale_discount": 0.24987
     }
   },
+  "sensitivity_design": [
+    180,
+    92160,
+    512,
+    60,
+    40,
+    50,
+    47,
+    366,
+    12,
+    7,
+    6,
+    1e-19
+  ],
   "validation": {
     "absolute_effect_nats": {
       "fixed": 0.08631300347667482,

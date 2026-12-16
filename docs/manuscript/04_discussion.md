@@ -186,3 +186,97 @@ The registry model benefited when negative results were hardest to see. Restorin
 ## Limits of the comparison
 
 The two studies use different labels. The three settings within a study reuse labels, and the paired errors preserve this dependence. The restoration changes one parameter at the stressed values of all others. Its effect can differ at another point in the model. The Lean results establish conditional statements. The matching executable checks test their boundaries on constructed examples. Neither step establishes that the assumed data-generating process holds in the field.
+
+
+# Exploratory sensitivity of the comparisons
+
+We chose the following diagnostics after examining the registered outcomes. All calculations reuse the public labels. The comparisons describe what happens inside the simulators and supply no independent replication.
+
+## Changing two assumptions together
+
+Write $g_i(a,b)$ for the oriented gain on label $i$. The registered parameter moves from the stressed value $a_0$ to the restored value $a_1$. We repeat that comparison after changing a second parameter from $b_0$ to $b_1$. For each label we calculate
+
+$$
+I_i = [g_i(a_1,b_1)-g_i(a_0,b_1)]-[g_i(a_1,b_0)-g_i(a_0,b_0)].
+$$ {#eq:twofactors}
+
+The interaction in [@eq:twofactors] has the units of gain. We average it over 512 labels and calculate the standard error from the paired interactions. A small interaction can coexist with different gains throughout the grid. In a sequential simulation the same random stream can yield a different event sequence after the first parameter change.
+
+## Overlap audit
+
+Does faster audit delivery matter when the audit is free?
+
+The proposal `priced_audit` competes with `fixed_source`. Gain is measured in net deployment utility per funding decision. The two gain columns vary `audit_price`.
+
+| Audit delay | Original 0.07, gain (SE) | Alternate 0.0, gain (SE) |
+| --- | --- | --- |
+| 3 | 0 (0) | 0 (0) |
+| 2 | 0 (0) | 0 (0) |
+| 1 | 0 (0) | 0.0021094 (0.0070203) |
+
+The original endpoint change was 0 (0). The alternative change was 0.0021094 (0.0070203). Their paired interaction was **0.0021094 (0.0070203)** in the same units.
+
+At the original setting of the second parameter, moving between endpoints changed the released observations for 0 labels, the pair of policy outputs for 0 and the pair of scores for 0. The gain changed for 0 labels. The winning policy switched strictly for 0. A policy output can include a probability even when the terminal action stays the same.
+
+Shorter waits alone leave the paid audit unused. With no fee and a one-period wait, the policies emit different records on 270 labels. Enumerating the 64 potential paths gives an expected gain of 0.003114 utility units there and zero at the other five cells. The simulation estimate is small beside its sampling error.
+
+## Missing site reports
+
+Does a policy assuming nearly complete disclosure survive selective reporting?
+
+The proposal `registry_likelihood` competes with `available_site_only`. Gain is measured in net deployment utility per multisite replication. The two gain columns vary `policy_publish_negative`.
+
+| Publish negative | Original 0.3, gain (SE) | Alternate 0.9, gain (SE) |
+| --- | --- | --- |
+| 0.13 | 0.45039 (0.027912) | 0.11064 (0.015217) |
+| 0.3225 | 0.25508 (0.025202) | 0.079199 (0.013132) |
+| 0.515 | 0.090137 (0.020356) | 0.034277 (0.0090188) |
+| 0.7075 | 0.0047852 (0.015432) | 0.0074219 (0.007006) |
+| 0.9 | -0.021289 (0.01066) | 0.002832 (0.0035854) |
+
+The original endpoint change was -0.47168 (0.027759). The alternative change was -0.10781 (0.015672). Their paired interaction was **0.36387 (0.026153)** in the same units.
+
+At the original setting of the second parameter, moving between endpoints changed the released observations for 504 labels, the pair of policy outputs for 504 and the pair of scores for 264. The gain changed for 254 labels. The winning policy switched strictly for 0. A policy output can include a probability even when the terminal action stays the same.
+
+At the original assumed disclosure rate the registry rule goes from a substantial advantage to a small disadvantage as negative findings become observable. A rule expecting 90% disclosure has a much flatter profile. The registry likelihood is sensitive to its reporting assumptions even with the same realized site outcomes.
+
+The two cover panels show these gains in their respective units. Bars represent one paired standard error within a cell. A line joins evaluated settings to guide the eye. It does not specify an interpolation law.
+
+## What is recovery worth?
+
+Let $g$ denote mean gain and $r$ the proposed policy’s mean recovery loss minus the baseline’s. A nonnegative weight $t$ converts recovery units into score units. For this hypothetical tradeoff,
+
+$$
+U(t)=g-tr,\qquad
+(\forall t\geq 0,\ U(t)>0)\ \Longleftrightarrow\ (g>0\ \land\ r\leq 0).
+$$ {#eq:recoverysign}
+
+The equivalence in [@eq:recoverysign] follows by testing zero and allowing arbitrarily large weights. Recovery may already contribute to the primary score. The weight measures an additional preference and needs a separate justification before practical use.
+
+## How concentrated is a strict lead?
+
+Orient individual contributions $x_i$ toward the leading arm. For any threshold $z\geq 0$, removing a set $D$ of at most $k$ labels discards a total bounded by
+
+$$
+\sum_{i\in D} x_i\ \leq\ kz+\sum_i\max(0,x_i-z).
+$$ {#eq:omitpairs}
+
+Each term is at most its capped part plus the positive excess. Sorting contributions from largest to smallest attains the worst removal. We report the smallest prefix that can erase the lead while retaining at least one label. A zero denotes an initial tie. If every pair favors one policy, no such prefix exists. The bound in [@eq:omitpairs] holds regardless of the probability that a particular pair goes missing.
+
+| Setting | Study I omissions | Study II omissions |
+|:---|---:|---:|
+| Mechanism | 3 | 0 |
+| Stress | 0 | 201 |
+| Restored | 0 | 13 |
+
+In the first mechanism setting, three targeted omissions suffice to erase the baseline’s net utility lead. Both stressed policies and their restored versions tie on the two means. In the second study, the proposal’s stress advantage requires 201 omissions to erase, while the restored baseline advantage requires 13. The mechanism score ties and its recovery difference of about −1.43e−18 is numerically negligible.
+
+The accompanying Lean development proves the conditional inequalities and checks recorded comparisons. The proofs do not establish field validity or the appropriateness of any recovery weight.
+
+## Two kinds of uncertainty in a registry
+
+An overlap audit matters only if its answer can change the funding choice enough to cover its fee. Disclosure creates a separate identification problem. Andrews and Kasy use systematic replications or distributions across studies to learn how publication depends on results [@andrews2017publication]. The simulated decision maker instead receives a reporting model. The reversal after negative reports become more visible shows the cost of keeping that model fixed when reporting changes. It supplies no estimate of the actual selection process.
+
+A useful audit would start with a prospective roster of eligible sites, including sites that never submit a result. Record recruitment overlap, completion dates, disclosure dates and the decision deadline separately. An unfinished study and a completed but undisclosed study produce the same public silence. Obtaining completion status independently makes it possible to test a competing administrative-delay model without inferring the sign of a missing result from its absence.
+
+Before opening later outcomes, freeze the audit price, the forecast for each site and the rule that turns a forecast into a funding choice. Compare overlap information delivered on time with the same information deliberately masked in a retrospective replay. Evaluate the reporting model on a later registration cohort using independently recovered outcomes. Reject the proposed value of silence if it disappears among completed studies after accounting for reporting delay. If missing outcomes cannot be recovered, report the range of decisions under both extreme sign assignments and identify choices that remain unresolved.
