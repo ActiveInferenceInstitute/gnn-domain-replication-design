@@ -1,0 +1,31 @@
+{
+  "models/acquisition.gnn.md": {
+    "read": "Action",
+    "sensor": "LikelihoodMapping",
+    "signal": "Observation",
+    "state": "HiddenState",
+    "transition": "TransitionMatrix"
+  },
+  "models/reference.gnn.md": {
+    "A": "LikelihoodMapping",
+    "B": "TransitionMatrix",
+    "C": "Preference",
+    "D": "Prior",
+    "G": "ExpectedFreeEnergy",
+    "o": "Observation",
+    "s": "HiddenState",
+    "u": "Action"
+  },
+  "models/replication-design.gnn.md": {
+    "action": "Action",
+    "estimate": "Observation",
+    "theta": "HiddenState"
+  },
+  "models/v2.gnn.md": {
+    "action": "Action",
+    "calendar": "Time",
+    "deploy": "Action",
+    "effects": "HiddenState",
+    "report": "Observation"
+  }
+}

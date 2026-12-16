@@ -1,0 +1,14 @@
+{
+  "id": "02",
+  "series": "Research design",
+  "motif": "Two labs, three cohorts and three claims",
+  "color": "#3255AF",
+  "light": "#ABC5FF",
+  "interpretation": [
+    "This comparison concerns one focal claim. Prices vary across measurements, so variance alone cannot rank a spending plan.",
+    "Lower loss means more probability on the eventual outcome. Forecasts use only results available when the plan was selected.",
+    "Claims in a shared cohort are correlated. Count complete simulated worlds when assessing variation across runs.",
+    "The fresh cohort and the repeated analyses cost the same here. Reuse changes the covariance of the added observations."
+  ],
+  "paper_title": "Replication design under cohort overlap and selective disclosure"
+}

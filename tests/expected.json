@@ -1,0 +1,12 @@
+{
+  "case": "02-replication",
+  "metrics": {
+    "fresh_net": 0.118517943745,
+    "repeat_net": 0.042279807438,
+    "stop_net": -0.0
+  },
+  "repository": "gnn-replication",
+  "schema": "gnn-research/reference-v1",
+  "source_sha256": "0b3dd0b6cb05125e67c3b36744921c05c6905aed368da699cbab5a03788fec97",
+  "stage": "synthetic"
+}

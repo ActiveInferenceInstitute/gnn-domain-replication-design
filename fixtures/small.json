@@ -1,0 +1,37 @@
+{
+  "schema": "gnn-replication/design-v1",
+  "claims": ["alpha", "beta", "gamma"],
+  "labs": ["lab-a", "lab-b"],
+  "cohorts": ["original", "archive", "new"],
+  "contexts": ["source", "target"],
+  "target_context": "target",
+  "new_cohort": "new",
+  "budget": 6,
+  "time_unit": "budget-unit tick",
+  "effect_unit": "standardized effect",
+  "deployment_threshold": 0.2,
+  "priors": {
+    "claim_mean": [0.25, 0.10, 0.40],
+    "claim_variance": [0.36, 0.26, 0.28],
+    "transfer_variance": [0.16, 0.16, 0.16],
+    "lab_variance": [0.09, 0.09],
+    "cohort_variance": [0.36, 0.20, 0.16]
+  },
+  "historical": [
+    {"id":"alpha-paper-a","claim":"alpha","lab":"lab-a","context":"source","cohort":"original","residual_variance":0.16},
+    {"id":"alpha-paper-b","claim":"alpha","lab":"lab-b","context":"source","cohort":"original","residual_variance":0.20},
+    {"id":"beta-paper","claim":"beta","lab":"lab-b","context":"source","cohort":"archive","residual_variance":0.16},
+    {"id":"gamma-paper","claim":"gamma","lab":"lab-a","context":"source","cohort":"archive","residual_variance":0.20}
+  ],
+  "actions": [
+    {"id":"reanalyze-alpha","kind":"reanalysis","cost":1,"claim":"alpha","lab":"lab-a","context":"source","cohort":"original","residual_variance":0.04},
+    {"id":"reanalyze-beta","kind":"reanalysis","cost":1,"claim":"beta","lab":"lab-b","context":"source","cohort":"archive","residual_variance":0.06},
+    {"id":"reanalyze-gamma","kind":"reanalysis","cost":1,"claim":"gamma","lab":"lab-a","context":"source","cohort":"archive","residual_variance":0.04},
+    {"id":"replicate-alpha","kind":"new_sample","cost":3,"claim":"alpha","lab":"lab-b","context":"source","cohort":"new","residual_variance":0.09},
+    {"id":"replicate-beta","kind":"new_sample","cost":3,"claim":"beta","lab":"lab-a","context":"source","cohort":"new","residual_variance":0.09},
+    {"id":"replicate-gamma","kind":"new_sample","cost":3,"claim":"gamma","lab":"lab-b","context":"source","cohort":"new","residual_variance":0.09},
+    {"id":"target-alpha","kind":"target_assessment","cost":4,"claim":"alpha","lab":"lab-b","context":"target","cohort":"new","residual_variance":0.06},
+    {"id":"target-beta","kind":"target_assessment","cost":4,"claim":"beta","lab":"lab-a","context":"target","cohort":"new","residual_variance":0.06},
+    {"id":"target-gamma","kind":"target_assessment","cost":4,"claim":"gamma","lab":"lab-b","context":"target","cohort":"new","residual_variance":0.06}
+  ]
+}

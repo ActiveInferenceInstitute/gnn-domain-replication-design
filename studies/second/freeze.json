@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "available_site_only",
+    "registry_likelihood"
+  ],
+  "design": "6d90c34313bd9d0cbf22f61cba7141e0b7243bb0384a21816b825e36e01c7348",
+  "inference": "mean, paired Monte Carlo SE, symmetric beta shapes 0.5 and 1",
+  "metric": "net deployment utility per multisite replication",
+  "n": 512,
+  "orientation": "max",
+  "phases": [
+    "mechanism",
+    "stress"
+  ],
+  "plan": "5ed8e0611130d740f9d650a023c622b43ace4c37445587f26e0980506babeaf4",
+  "preregistration": "c4adaa592cdba9043362f835275c2b6f6706354d751c00872dfcca474ddaa2a5",
+  "primary_contrast": "paired signed gain within mechanism, stress and stress minus mechanism",
+  "recovery": "Brier loss for the sign of the population effect.",
+  "runner": "ded1b2181f692710e9060d90255d7c506b370e58e3de58149828fdc8a75841a4",
+  "schema": "gnn-independent/v1",
+  "statistics": "d652250bafde0332a35accb65c713adb60a5433232c79d79274dac5a4405e2b8",
+  "study": "02.second",
+  "validator": "6958410a8bbbf53545ae09588bf354c6ae975a0f061a394c552258182152bbe1"
+}

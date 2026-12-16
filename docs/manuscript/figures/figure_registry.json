@@ -1,0 +1,77 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "panel-1.png",
+      "caption": "With known overlap, each new-cohort option reduces alpha's target-effect variance more than reanalysis.",
+      "label": "fig:panel1",
+      "metadata": {
+        "alt_text": "effect squared. History only 0.36752, Reanalysis 0.35809, Fresh sample 0.29273, Target assessment 0.1684."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-2.png",
+      "caption": "The policies yield different average predictive losses on the same ten simulated worlds.",
+      "label": "fig:panel2",
+      "metadata": {
+        "alt_text": "nats per claim. Independent 0.80113, Aware fixed 0.71482, Aware adaptive 0.78969."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-3.png",
+      "caption": "Marginal interval coverage averages over three claims within each of ten simulated worlds.",
+      "label": "fig:panel3",
+      "metadata": {
+        "alt_text": "fraction of claims. Independent 0.83333, Aware fixed 0.86667, Aware adaptive 0.86667."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-4.png",
+      "caption": "Three reanalyses and one fresh alpha sample each cost three budget units, and both use covariance-aware inference.",
+      "label": "fig:panel4",
+      "metadata": {
+        "alt_text": "nats per claim. Three reanalyses 0.98648, One fresh sample 0.91248."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-5.png",
+      "caption": "Fewer necessary deletions indicate a ranking that depends more on particular paired fixture worlds.",
+      "label": "fig:panel5",
+      "metadata": {
+        "alt_text": "minimum omitted paired worlds. Fixed vs pooled 3, Fixed vs adaptive 2, Fresh vs reanal. 3."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-6.png",
+      "caption": "Mean reference allocation regret from ignoring cohort dependence, by budget ceiling, across 48 matched histories.",
+      "label": "fig:panel6",
+      "metadata": {
+        "alt_text": "effect units summed across claims. 0 0, 1 0.0021242, 2 0.001631, 3 0.0085327, 4 0.0062173, 5 0.0052233, 6 0.0067718."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-7.png",
+      "caption": "Mean net deployment utility per world across the held-out worlds. Higher values are preferred. The first two rows form the paired comparison.",
+      "label": "fig:panel7",
+      "metadata": {
+        "alt_text": "net deployment utility per world. fixed 0.33848, adaptive 0.34141, independent 0.33848, replan 0.33848."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "paired.png",
+      "caption": "Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use separate scales.",
+      "label": "fig:paired",
+      "metadata": {
+        "alt_text": "Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}

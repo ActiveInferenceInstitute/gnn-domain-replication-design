@@ -1,0 +1,13 @@
+{
+  "id": "02",
+  "repository": "gnn-domain-replication-design",
+  "historical": "gnn-replication",
+  "branch": "codex/02-replication",
+  "case": "02-replication",
+  "baseline": "e4ecf2752fb2fc9b8f866f76718729bae571bb09",
+  "studies": [
+    "primary",
+    "second"
+  ],
+  "capabilities": []
+}

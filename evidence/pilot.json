@@ -1,0 +1,1009 @@
+{
+  "alpha_variance": {
+    "Fresh sample": 0.29272714095737484,
+    "History only": 0.367518039741526,
+    "Reanalysis": 0.35808508522001037,
+    "Target assessment": 0.1683950454033355
+  },
+  "config_sha256": "c811428595b81ad3c9cf4cab26ec3a2518719e95c4b69ac346869a0c6e605820",
+  "design": {
+    "budget": 6,
+    "claims": [
+      "alpha",
+      "beta",
+      "gamma"
+    ],
+    "cohorts": [
+      "original",
+      "archive",
+      "new"
+    ],
+    "contexts": [
+      "source",
+      "target"
+    ],
+    "costs": {
+      "new_sample": 3,
+      "reanalysis": 1,
+      "stop": 0,
+      "target_assessment": 4
+    },
+    "historical_studies": 4,
+    "initial_affordable_subsets": 53,
+    "labs": [
+      "lab-a",
+      "lab-b"
+    ],
+    "target_context": "target",
+    "threshold": 0.2,
+    "tolerance": 1e-12
+  },
+  "equal_spend": {
+    "designs": {
+      "One fresh sample": [
+        "replicate-alpha"
+      ],
+      "Three reanalyses": [
+        "reanalyze-alpha",
+        "reanalyze-beta",
+        "reanalyze-gamma"
+      ]
+    },
+    "fresh_minus_reanalysis": {
+      "coverage90": {
+        "mean": -0.03333333333333333,
+        "world_sd": 0.10540925533894598,
+        "world_se": 0.03333333333333333
+      },
+      "mean_deployment_regret": {
+        "mean": -0.0387556351208773,
+        "world_sd": 0.221185281165517,
+        "world_se": 0.06994492733877762
+      },
+      "mean_negative_log_density": {
+        "mean": -0.07399926955144502,
+        "world_sd": 0.21813505588370072,
+        "world_se": 0.06898036141206078
+      },
+      "spent": {
+        "mean": 0,
+        "world_sd": 0.0,
+        "world_se": 0.0
+      }
+    },
+    "means": {
+      "One fresh sample": {
+        "coverage90": 0.8333333333333334,
+        "mean_deployment_regret": 0.12691629388051698,
+        "mean_negative_log_density": 0.9124819291468059,
+        "spent": 3
+      },
+      "Three reanalyses": {
+        "coverage90": 0.8666666666666667,
+        "mean_deployment_regret": 0.16567192900139427,
+        "mean_negative_log_density": 0.986481198698251,
+        "spent": 3
+      }
+    },
+    "worlds": {
+      "One fresh sample": [
+        {
+          "coverage90": 0.6666666666666666,
+          "mean_deployment_regret": 0.06283969584821134,
+          "mean_negative_log_density": 1.0606114890828673,
+          "seed": 0,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.08254513914215801,
+          "mean_negative_log_density": 0.4487761604782216,
+          "seed": 1,
+          "spent": 3
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "mean_deployment_regret": 0.05063461442579289,
+          "mean_negative_log_density": 0.9802396273817172,
+          "seed": 2,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.13248116703044047,
+          "mean_negative_log_density": 0.6140919005905641,
+          "seed": 3,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.24102267588398574,
+          "mean_negative_log_density": 0.5880636077551352,
+          "seed": 4,
+          "spent": 3
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "mean_deployment_regret": 0.11606041845587106,
+          "mean_negative_log_density": 1.8237533303655857,
+          "seed": 5,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 0.37140477986909115,
+          "seed": 6,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.1485808385867134,
+          "mean_negative_log_density": 0.5487722550508525,
+          "seed": 7,
+          "spent": 3
+        },
+        {
+          "coverage90": 0.3333333333333333,
+          "mean_deployment_regret": 0.23985725079834444,
+          "mean_negative_log_density": 1.6271392561386493,
+          "seed": 8,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.19514113863365254,
+          "mean_negative_log_density": 1.0619668847553756,
+          "seed": 9,
+          "spent": 3
+        }
+      ],
+      "Three reanalyses": [
+        {
+          "coverage90": 0.6666666666666666,
+          "mean_deployment_regret": 0.25441022326422086,
+          "mean_negative_log_density": 1.4358232845143215,
+          "seed": 0,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 0.36297109167341546,
+          "seed": 1,
+          "spent": 3
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "mean_deployment_regret": 0.05063461442579289,
+          "mean_negative_log_density": 1.3205991289781747,
+          "seed": 2,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.13248116703044047,
+          "mean_negative_log_density": 0.5061189596929946,
+          "seed": 3,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.04021212627457588,
+          "mean_negative_log_density": 0.5005653069256512,
+          "seed": 4,
+          "spent": 3
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "mean_deployment_regret": 0.6410167813195936,
+          "mean_negative_log_density": 2.116797274182741,
+          "seed": 5,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.195895608428552,
+          "mean_negative_log_density": 0.6320276280285856,
+          "seed": 6,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.14692763063711456,
+          "mean_negative_log_density": 0.5693717875224421,
+          "seed": 7,
+          "spent": 3
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 1.424254551705982,
+          "seed": 8,
+          "spent": 3
+        },
+        {
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.19514113863365254,
+          "mean_negative_log_density": 0.9962829737582019,
+          "seed": 9,
+          "spent": 3
+        }
+      ]
+    }
+  },
+  "findings": "For the synthetic alpha claim, each new-cohort option reduced posterior variance more than reanalysis, while the fixed-spend pilot showed tradeoffs across the three claims.",
+  "limits": "The pilot uses ten matched synthetic worlds, known variance components, one new cohort, and complete follow-up.",
+  "model_sha256": "aebf4ad4ee6a496ea94cc0da0c5ccae7350de37aa23198e60aae964c10bd3b5c",
+  "panels": [
+    {
+      "caption": "With known overlap, each new-cohort option reduces alpha's target-effect variance more than reanalysis.",
+      "labels": [
+        "History only",
+        "Reanalysis",
+        "Fresh sample",
+        "Target assessment"
+      ],
+      "title": "Alpha forecast variance",
+      "unit": "effect squared",
+      "values": [
+        0.367518039741526,
+        0.35808508522001037,
+        0.29272714095737484,
+        0.1683950454033355
+      ]
+    },
+    {
+      "caption": "The policies yield different average predictive losses on the same ten simulated worlds.",
+      "labels": [
+        "Independent",
+        "Aware fixed",
+        "Aware adaptive"
+      ],
+      "title": "Predictive log loss",
+      "unit": "nats per claim",
+      "values": [
+        0.801128299893648,
+        0.7148152964169732,
+        0.7896900697580677
+      ]
+    },
+    {
+      "caption": "Marginal interval coverage averages over three claims within each of ten simulated worlds.",
+      "labels": [
+        "Independent",
+        "Aware fixed",
+        "Aware adaptive"
+      ],
+      "title": "Coverage of 90% intervals",
+      "unit": "fraction of claims",
+      "values": [
+        0.8333333333333334,
+        0.8666666666666667,
+        0.8666666666666667
+      ]
+    },
+    {
+      "caption": "Three reanalyses and one fresh alpha sample each cost three budget units, and both use covariance-aware inference.",
+      "labels": [
+        "Three reanalyses",
+        "One fresh sample"
+      ],
+      "title": "Predictive loss at equal spend",
+      "unit": "nats per claim",
+      "values": [
+        0.986481198698251,
+        0.9124819291468059
+      ]
+    }
+  ],
+  "pilot": {
+    "adaptive_minus_fixed": {
+      "coverage90": {
+        "mean": 0.0,
+        "world_sd": 0.0,
+        "world_se": 0.0
+      },
+      "mean_deployment_regret": {
+        "mean": 0.012192905623378039,
+        "world_sd": 0.09474477519671944,
+        "world_se": 0.029960928602226104
+      },
+      "mean_negative_log_density": {
+        "mean": 0.07487477334109455,
+        "world_sd": 0.18204036475298455,
+        "world_se": 0.057566217870726626
+      },
+      "spent": {
+        "mean": 0,
+        "world_sd": 0.0,
+        "world_se": 0.0
+      }
+    },
+    "fixed_minus_independent": {
+      "coverage90": {
+        "mean": 0.03333333333333333,
+        "world_sd": 0.10540925533894598,
+        "world_se": 0.03333333333333333
+      },
+      "mean_deployment_regret": {
+        "mean": -0.021159420384228612,
+        "world_sd": 0.10792488372524262,
+        "world_se": 0.03412884487806046
+      },
+      "mean_negative_log_density": {
+        "mean": -0.08631300347667482,
+        "world_sd": 0.18993395484952555,
+        "world_se": 0.060062390232808426
+      },
+      "spent": {
+        "mean": 0,
+        "world_sd": 0.0,
+        "world_se": 0.0
+      }
+    },
+    "means": {
+      "adaptive": {
+        "coverage90": 0.8666666666666667,
+        "mean_deployment_regret": 0.08311105287250609,
+        "mean_negative_log_density": 0.7896900697580677,
+        "spent": 6
+      },
+      "fixed": {
+        "coverage90": 0.8666666666666667,
+        "mean_deployment_regret": 0.07091814724912804,
+        "mean_negative_log_density": 0.7148152964169732,
+        "spent": 6
+      },
+      "independent": {
+        "coverage90": 0.8333333333333334,
+        "mean_deployment_regret": 0.09207756763335666,
+        "mean_negative_log_density": 0.801128299893648,
+        "spent": 6
+      }
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "worlds": {
+      "adaptive": [
+        {
+          "coverage90": 0.6666666666666666,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma",
+            "stop"
+          ],
+          "initial_plan_gain": 0.2070408306958914,
+          "mean_deployment_regret": 0.25441022326422086,
+          "mean_negative_log_density": 1.3083899525770508,
+          "seed": 0,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta",
+            "stop"
+          ],
+          "initial_plan_gain": 0.1396468013961084,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 0.268776259134394,
+          "seed": 1,
+          "spent": 6
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma",
+            "stop"
+          ],
+          "initial_plan_gain": 0.15684744997533373,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 1.0006548908158137,
+          "seed": 2,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma",
+            "stop"
+          ],
+          "initial_plan_gain": 0.12402322470135271,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 0.37032400160479345,
+          "seed": 3,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma",
+            "stop"
+          ],
+          "initial_plan_gain": 0.15256916085697442,
+          "mean_deployment_regret": 0.20938019146910225,
+          "mean_negative_log_density": 0.7930960157648715,
+          "seed": 4,
+          "spent": 6
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.14908115671556593,
+          "mean_deployment_regret": 0.11606041845587106,
+          "mean_negative_log_density": 1.367810143952787,
+          "seed": 5,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.19608719864256627,
+          "mean_deployment_regret": 0.06954356265596034,
+          "mean_negative_log_density": 0.4134602685498437,
+          "seed": 6,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma",
+            "stop"
+          ],
+          "initial_plan_gain": 0.11685834840009102,
+          "mean_deployment_regret": 0.1485808385867134,
+          "mean_negative_log_density": 0.40172032165114696,
+          "seed": 7,
+          "spent": 6
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "decisions": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.1605964939903287,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 1.3760227141448491,
+          "seed": 8,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta",
+            "stop"
+          ],
+          "initial_plan_gain": 0.047860169713494966,
+          "mean_deployment_regret": 0.03313529429319293,
+          "mean_negative_log_density": 0.5966461293851263,
+          "seed": 9,
+          "spent": 6
+        }
+      ],
+      "fixed": [
+        {
+          "coverage90": 0.6666666666666666,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.2070408306958914,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 0.8545628417671396,
+          "seed": 0,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.1396468013961084,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 0.3031364370149017,
+          "seed": 1,
+          "spent": 6
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma",
+            "stop"
+          ],
+          "initial_plan_gain": 0.15684744997533373,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 1.0006548908158137,
+          "seed": 2,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.12402322470135271,
+          "mean_deployment_regret": 0.13248116703044047,
+          "mean_negative_log_density": 0.384875888479194,
+          "seed": 3,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.15256916085697442,
+          "mean_deployment_regret": 0.20938019146910225,
+          "mean_negative_log_density": 0.4115983248317854,
+          "seed": 4,
+          "spent": 6
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.14908115671556593,
+          "mean_deployment_regret": 0.11606041845587106,
+          "mean_negative_log_density": 1.367810143952787,
+          "seed": 5,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.19608719864256627,
+          "mean_deployment_regret": 0.06954356265596034,
+          "mean_negative_log_density": 0.4134602685498437,
+          "seed": 6,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.11685834840009102,
+          "mean_deployment_regret": 0.1485808385867134,
+          "mean_negative_log_density": 0.43938532522829066,
+          "seed": 7,
+          "spent": 6
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "decisions": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.1605964939903287,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 1.3760227141448491,
+          "seed": 8,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta",
+            "stop"
+          ],
+          "initial_plan_gain": 0.047860169713494966,
+          "mean_deployment_regret": 0.03313529429319293,
+          "mean_negative_log_density": 0.5966461293851263,
+          "seed": 9,
+          "spent": 6
+        }
+      ],
+      "independent": [
+        {
+          "coverage90": 0.3333333333333333,
+          "decisions": [
+            "reanalyze-alpha",
+            "reanalyze-beta",
+            "target-gamma",
+            "stop"
+          ],
+          "initial_plan_gain": 0.19190372730464364,
+          "mean_deployment_regret": 0.25441022326422086,
+          "mean_negative_log_density": 1.34803021995198,
+          "seed": 0,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-beta",
+            "stop"
+          ],
+          "initial_plan_gain": 0.21008978235038608,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 0.2260102222889583,
+          "seed": 1,
+          "spent": 6
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "decisions": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-gamma",
+            "stop"
+          ],
+          "initial_plan_gain": 0.17374854407678672,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 1.2033718923356533,
+          "seed": 2,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-beta",
+            "stop"
+          ],
+          "initial_plan_gain": 0.13128529231993746,
+          "mean_deployment_regret": 0.13248116703044047,
+          "mean_negative_log_density": 0.545757066111201,
+          "seed": 3,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-beta",
+            "stop"
+          ],
+          "initial_plan_gain": 0.14253842671328196,
+          "mean_deployment_regret": 0.04021212627457588,
+          "mean_negative_log_density": 0.3049433235701307,
+          "seed": 4,
+          "spent": 6
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "decisions": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.14747507300425236,
+          "mean_deployment_regret": 0.11606041845587106,
+          "mean_negative_log_density": 1.545333874108443,
+          "seed": 5,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.17201805888451296,
+          "mean_deployment_regret": 0.195895608428552,
+          "mean_negative_log_density": 0.46338046024441454,
+          "seed": 6,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.09709222009168222,
+          "mean_deployment_regret": 0.1485808385867134,
+          "mean_negative_log_density": 0.4316425647313793,
+          "seed": 7,
+          "spent": 6
+        },
+        {
+          "coverage90": 0.6666666666666666,
+          "decisions": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha",
+            "stop"
+          ],
+          "initial_plan_gain": 0.14771868091069698,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 1.2253554248543643,
+          "seed": 8,
+          "spent": 6
+        },
+        {
+          "coverage90": 1.0,
+          "decisions": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta",
+            "stop"
+          ],
+          "initial_plan_gain": 0.06922802449833945,
+          "mean_deployment_regret": 0.03313529429319293,
+          "mean_negative_log_density": 0.7174579507399549,
+          "seed": 9,
+          "spent": 6
+        }
+      ]
+    }
+  },
+  "question": "When should a funder buy a new sample or assess the target context instead of reanalyzing a shared cohort?",
+  "replay": {
+    "policies": {
+      "adaptive": {
+        "coverage90": 1.0,
+        "decisions": [
+          "reanalyze-beta",
+          "reanalyze-alpha",
+          "target-alpha",
+          "stop"
+        ],
+        "forecasts": {
+          "alpha": {
+            "deploy": false,
+            "interval90": [
+              -1.3183127300623263,
+              0.008747146717623111
+            ],
+            "mean": -0.6547827916723516,
+            "variance": 0.1627295907864127
+          },
+          "beta": {
+            "deploy": false,
+            "interval90": [
+              -1.237649176723433,
+              0.5210105847138323
+            ],
+            "mean": -0.3583192960048003,
+            "variance": 0.2857913954234266
+          },
+          "gamma": {
+            "deploy": true,
+            "interval90": [
+              0.01898841016816255,
+              1.8839966331190776
+            ],
+            "mean": 0.9514925216436201,
+            "variance": 0.3214008322809838
+          }
+        },
+        "initial_plan_gain": 0.06552060832797645,
+        "mean_deployment_regret": 0.0,
+        "mean_negative_log_density": 0.6655022196959028,
+        "scores": {
+          "claims": {
+            "alpha": {
+              "covered": true,
+              "deployment_regret": 0.0,
+              "negative_log_density": 0.20921102546961284
+            },
+            "beta": {
+              "covered": true,
+              "deployment_regret": 0.0,
+              "negative_log_density": 0.5644355337199256
+            },
+            "gamma": {
+              "covered": true,
+              "deployment_regret": 0.0,
+              "negative_log_density": 1.22286009989817
+            }
+          },
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 0.6655022196959028
+        },
+        "seed": 17,
+        "spent": 6
+      },
+      "fixed": {
+        "coverage90": 1.0,
+        "decisions": [
+          "reanalyze-beta",
+          "reanalyze-gamma",
+          "target-beta",
+          "stop"
+        ],
+        "forecasts": {
+          "alpha": {
+            "deploy": false,
+            "interval90": [
+              -1.157214583106449,
+              0.8359541878097366
+            ],
+            "mean": -0.16063019764835618,
+            "variance": 0.36709092061910764
+          },
+          "beta": {
+            "deploy": false,
+            "interval90": [
+              -0.9315533202207937,
+              0.2921199133800092
+            ],
+            "mean": -0.31971670342039227,
+            "variance": 0.13836186777599624
+          },
+          "gamma": {
+            "deploy": true,
+            "interval90": [
+              0.15292673226595732,
+              1.9091516323876234
+            ],
+            "mean": 1.0310391823267904,
+            "variance": 0.28500058787991167
+          }
+        },
+        "initial_plan_gain": 0.06552060832797645,
+        "mean_deployment_regret": 0.0,
+        "mean_negative_log_density": 1.0202923056199042,
+        "scores": {
+          "claims": {
+            "alpha": {
+              "covered": true,
+              "deployment_regret": 0.0,
+              "negative_log_density": 1.1800909847810073
+            },
+            "beta": {
+              "covered": true,
+              "deployment_regret": 0.0,
+              "negative_log_density": 0.3867221244279917
+            },
+            "gamma": {
+              "covered": true,
+              "deployment_regret": 0.0,
+              "negative_log_density": 1.494063807650714
+            }
+          },
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 1.0202923056199042
+        },
+        "seed": 17,
+        "spent": 6
+      },
+      "independent": {
+        "coverage90": 1.0,
+        "decisions": [
+          "reanalyze-beta",
+          "reanalyze-gamma",
+          "target-beta",
+          "stop"
+        ],
+        "forecasts": {
+          "alpha": {
+            "deploy": false,
+            "interval90": [
+              -1.211713562978244,
+              0.6651364970758854
+            ],
+            "mean": -0.2732885329511794,
+            "variance": 0.325495247784049
+          },
+          "beta": {
+            "deploy": false,
+            "interval90": [
+              -0.8268114361399842,
+              0.4185380343917885
+            ],
+            "mean": -0.20413670087409783,
+            "variance": 0.14330718856189129
+          },
+          "gamma": {
+            "deploy": true,
+            "interval90": [
+              0.061288235506641975,
+              1.8116691332509165
+            ],
+            "mean": 0.9364786843787792,
+            "variance": 0.28310701150911977
+          }
+        },
+        "initial_plan_gain": 0.10792961545411843,
+        "mean_deployment_regret": 0.0,
+        "mean_negative_log_density": 0.7881194788447706,
+        "scores": {
+          "claims": {
+            "alpha": {
+              "covered": true,
+              "deployment_regret": 0.0,
+              "negative_log_density": 0.9779447263311053
+            },
+            "beta": {
+              "covered": true,
+              "deployment_regret": 0.0,
+              "negative_log_density": 0.1484041312173675
+            },
+            "gamma": {
+              "covered": true,
+              "deployment_regret": 0.0,
+              "negative_log_density": 1.238009578985839
+            }
+          },
+          "coverage90": 1.0,
+          "mean_deployment_regret": 0.0,
+          "mean_negative_log_density": 0.7881194788447706
+        },
+        "seed": 17,
+        "spent": 6
+      }
+    },
+    "seed": 17
+  },
+  "short": "Replication under overlap",
+  "title": "Allocating Replications Under Shared Cohorts and Finite Budgets"
+}

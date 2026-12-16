@@ -1,0 +1,36 @@
+{
+  "axes": {
+    "claims": 3,
+    "cohorts": 3,
+    "contexts": 2,
+    "labs": 2
+  },
+  "clock": {
+    "horizon": 6,
+    "rule": "replay.run",
+    "unit": "budget-unit tick"
+  },
+  "config_schema": "gnn-replication/design-v1",
+  "configuration": "fixtures/small.json",
+  "decisions": {
+    "new_sample": 3,
+    "reanalysis": 1,
+    "stop": 0,
+    "target_assessment": 4
+  },
+  "factors": {
+    "Z": "cohorts.incidence",
+    "action": "design.best_plan",
+    "cohort": "priors.cohort_variance",
+    "delta": "priors.transfer_variance",
+    "deploy": "score.terminal",
+    "estimate": "replay.generate",
+    "lab": "priors.lab_variance",
+    "remaining": "design.PublicView.remaining",
+    "residual": "Study.residual_variance",
+    "target": "cohorts.target_loadings",
+    "theta": "priors.claim_mean, priors.claim_variance"
+  },
+  "schema": "gnn-replication/model-binding-v1",
+  "source_sha256": "aebf4ad4ee6a496ea94cc0da0c5ccae7350de37aa23198e60aae964c10bd3b5c"
+}

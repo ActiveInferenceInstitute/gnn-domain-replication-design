@@ -1,0 +1,18 @@
+{
+  "primary": {
+    "assumptions": "(delay duration deadline : ℕ) (late : deadline ≤ delay) (positive : 0 < duration)",
+    "model": "077ebb4bf7136e6884a46aac87bd4df2aea9ba318b8fde8bb0c8d468c6503713",
+    "scope": "Conditional arithmetic or set identity. The executable implementation and scientific premises require separate checks.",
+    "theorems": [
+      "ValidationReplicationDesign.audit_deadline"
+    ]
+  },
+  "second": {
+    "assumptions": "(mass rate : ℝ)",
+    "model": "9f7d24d5f5e967ecc7166548cf4c7cdec93b0a2bf798700de39b6c6e5e4a14bf",
+    "scope": "Conditional arithmetic or set identity. The executable implementation and scientific premises require separate checks.",
+    "theorems": [
+      "ValidationReplicationDesign.random_disclosure"
+    ]
+  }
+}

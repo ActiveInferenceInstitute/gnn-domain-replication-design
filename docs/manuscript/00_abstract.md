@@ -1,0 +1,3 @@
+# Abstract
+
+Research registries can disclose overlap between cohorts and reveal that some results are missing. We examine whether to purchase an overlap audit and how to use silence from a registered site. We generated 512 new synthetic worlds per study and replayed each label under the specified mechanism and a stress condition. The estimated gain in net funding utility was 0.01664 (paired standard error 0.01063). The policies for net deployment utility tied in all 512 mechanism worlds. Delay can remove every actionable audit branch. Registry information matters when the chance of disclosure depends on the result. These contrasts concern the specified simulation laws. Earlier controls are retained separately.

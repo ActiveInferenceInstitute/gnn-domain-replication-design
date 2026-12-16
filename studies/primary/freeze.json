@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "fixed_source",
+    "priced_audit"
+  ],
+  "design": "b61a098bd82e7ed4f6bf7f9a30f318333d2f19aab2ba1565828527dddc58d664",
+  "inference": "mean, paired Monte Carlo SE, symmetric beta shapes 0.5 and 1",
+  "metric": "net deployment utility per funding decision",
+  "n": 512,
+  "orientation": "max",
+  "phases": [
+    "mechanism",
+    "stress"
+  ],
+  "plan": "c3adf7081055743214c094d2476c3ddec34c9427d48aa47f517107cab9da54de",
+  "preregistration": "69a20fa8ee102e72e3f9a7fff802a34d96a2e6cec641193f4ce78355da2ca222",
+  "primary_contrast": "paired signed gain within mechanism, stress and stress minus mechanism",
+  "recovery": "Brier loss on the sign of the true deployment effect.",
+  "runner": "ded1b2181f692710e9060d90255d7c506b370e58e3de58149828fdc8a75841a4",
+  "schema": "gnn-independent/v1",
+  "statistics": "d652250bafde0332a35accb65c713adb60a5433232c79d79274dac5a4405e2b8",
+  "study": "02.primary",
+  "validator": "69a5040cab54bce9d3752ee3c99292e6f9ac95fc6f5f957a2b53b92ccf6305a6"
+}

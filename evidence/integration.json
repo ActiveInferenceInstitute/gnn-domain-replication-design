@@ -1,0 +1,859 @@
+{
+  "bridge": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+  "files": {
+    "models/acquisition.gnn.md": {
+      "graph": {
+        "annotations": {
+          "read": "Action",
+          "sensor": "LikelihoodMapping",
+          "signal": "Observation",
+          "state": "HiddenState",
+          "transition": "TransitionMatrix"
+        },
+        "axes": {
+          "belief": [
+            2
+          ],
+          "fee": [
+            2
+          ],
+          "read": [
+            2
+          ],
+          "risk": [
+            1
+          ],
+          "sensor": [
+            3,
+            2,
+            2
+          ],
+          "signal": [
+            3
+          ],
+          "state": [
+            2
+          ],
+          "transition": [
+            2,
+            2
+          ]
+        },
+        "edges": [
+          [
+            [
+              "state"
+            ],
+            "DIRECTED",
+            [
+              "sensor"
+            ]
+          ],
+          [
+            [
+              "read"
+            ],
+            "DIRECTED",
+            [
+              "sensor"
+            ]
+          ],
+          [
+            [
+              "sensor"
+            ],
+            "DIRECTED",
+            [
+              "signal"
+            ]
+          ],
+          [
+            [
+              "signal"
+            ],
+            "DIRECTED",
+            [
+              "belief"
+            ]
+          ],
+          [
+            [
+              "belief"
+            ],
+            "DIRECTED",
+            [
+              "transition"
+            ]
+          ],
+          [
+            [
+              "transition"
+            ],
+            "DIRECTED",
+            [
+              "state"
+            ]
+          ],
+          [
+            [
+              "fee"
+            ],
+            "DIRECTED",
+            [
+              "risk"
+            ]
+          ],
+          [
+            [
+              "belief"
+            ],
+            "DIRECTED",
+            [
+              "risk"
+            ]
+          ],
+          [
+            [
+              "risk"
+            ],
+            "DIRECTED",
+            [
+              "read"
+            ]
+          ]
+        ],
+        "horizon": 2,
+        "name": "02-replication optional sensing",
+        "parameters": {
+          "early_cost": 0.015,
+          "late_cost": 0.102,
+          "outcomes": 3,
+          "prior_yes": 0.61
+        }
+      },
+      "identifiers": {
+        "read": "term-action",
+        "sensor": "term-likelihood",
+        "signal": "term-observation",
+        "state": "term-hidden-state",
+        "transition": "term-transition"
+      },
+      "local_roles": [
+        "belief",
+        "fee",
+        "risk"
+      ],
+      "original_labels": {},
+      "sha256": "54f93ba57e0e6d889d444a19314cedcd27a19b577a026904ab72eb05c811b801"
+    },
+    "models/reference.gnn.md": {
+      "graph": {
+        "annotations": {
+          "A": "LikelihoodMapping",
+          "B": "TransitionMatrix",
+          "C": "Preference",
+          "D": "Prior",
+          "G": "ExpectedFreeEnergy",
+          "o": "Observation",
+          "s": "HiddenState",
+          "u": "Action"
+        },
+        "axes": {
+          "A": [
+            3,
+            2,
+            3
+          ],
+          "B": [
+            2,
+            2
+          ],
+          "C": [
+            3
+          ],
+          "D": [
+            2
+          ],
+          "E": [
+            3
+          ],
+          "G": [
+            3
+          ],
+          "K": [
+            3
+          ],
+          "o": [
+            3
+          ],
+          "q_pi": [
+            3
+          ],
+          "s": [
+            2
+          ],
+          "u": [
+            3
+          ]
+        },
+        "edges": [
+          [
+            [
+              "s"
+            ],
+            "DIRECTED",
+            [
+              "A"
+            ]
+          ],
+          [
+            [
+              "u"
+            ],
+            "DIRECTED",
+            [
+              "A"
+            ]
+          ],
+          [
+            [
+              "A"
+            ],
+            "DIRECTED",
+            [
+              "o"
+            ]
+          ],
+          [
+            [
+              "D"
+            ],
+            "DIRECTED",
+            [
+              "s"
+            ]
+          ],
+          [
+            [
+              "s"
+            ],
+            "DIRECTED",
+            [
+              "B"
+            ]
+          ],
+          [
+            [
+              "C"
+            ],
+            "DIRECTED",
+            [
+              "G"
+            ]
+          ],
+          [
+            [
+              "K"
+            ],
+            "DIRECTED",
+            [
+              "G"
+            ]
+          ],
+          [
+            [
+              "A"
+            ],
+            "DIRECTED",
+            [
+              "G"
+            ]
+          ],
+          [
+            [
+              "D"
+            ],
+            "DIRECTED",
+            [
+              "G"
+            ]
+          ],
+          [
+            [
+              "G"
+            ],
+            "DIRECTED",
+            [
+              "q_pi"
+            ]
+          ],
+          [
+            [
+              "E"
+            ],
+            "DIRECTED",
+            [
+              "q_pi"
+            ]
+          ],
+          [
+            [
+              "q_pi"
+            ],
+            "DIRECTED",
+            [
+              "u"
+            ]
+          ]
+        ],
+        "horizon": 1,
+        "name": "Replication allocation",
+        "parameters": {
+          "copy_probability": 0.48,
+          "fresh_cost": 0.102,
+          "fresh_missing": 0.15,
+          "fresh_no": 0.16,
+          "fresh_yes": 0.86,
+          "precision": 12.0,
+          "prior_yes": 0.61,
+          "repeat_cost": 0.015,
+          "repeat_missing": 0.05,
+          "repeat_no": 0.26,
+          "repeat_yes": 0.82
+        }
+      },
+      "identifiers": {
+        "A": "term-likelihood",
+        "B": "term-transition",
+        "C": "term-preference",
+        "D": "term-prior",
+        "G": "term-expected-free-energy",
+        "o": "term-observation",
+        "s": "term-hidden-state",
+        "u": "term-action"
+      },
+      "local_roles": [
+        "E",
+        "K",
+        "q_pi"
+      ],
+      "original_labels": {
+        "A": "LikelihoodMatrix",
+        "B": "TransitionMatrix",
+        "C": "LogPreferenceVector",
+        "D": "PriorOverHiddenStates",
+        "E": "Habit",
+        "G": "ExpectedFreeEnergy",
+        "K": "ActionCost",
+        "o": "Observation",
+        "q_pi": "PolicyPosterior",
+        "s": "HiddenState",
+        "u": "Action"
+      },
+      "sha256": "0b3dd0b6cb05125e67c3b36744921c05c6905aed368da699cbab5a03788fec97"
+    },
+    "models/replication-design.gnn.md": {
+      "graph": {
+        "annotations": {
+          "action": "Action",
+          "estimate": "Observation",
+          "theta": "HiddenState"
+        },
+        "axes": {
+          "Z": [
+            1,
+            3
+          ],
+          "action": [
+            1
+          ],
+          "cohort": [
+            3
+          ],
+          "delta": [
+            3
+          ],
+          "deploy": [
+            3
+          ],
+          "estimate": [
+            1
+          ],
+          "lab": [
+            2
+          ],
+          "remaining": [
+            1
+          ],
+          "residual": [
+            1
+          ],
+          "target": [
+            3
+          ],
+          "theta": [
+            3
+          ]
+        },
+        "edges": [
+          [
+            [
+              "theta"
+            ],
+            "DIRECTED",
+            [
+              "target"
+            ]
+          ],
+          [
+            [
+              "delta"
+            ],
+            "DIRECTED",
+            [
+              "target"
+            ]
+          ],
+          [
+            [
+              "theta"
+            ],
+            "DIRECTED",
+            [
+              "estimate"
+            ]
+          ],
+          [
+            [
+              "delta"
+            ],
+            "DIRECTED",
+            [
+              "estimate"
+            ]
+          ],
+          [
+            [
+              "lab"
+            ],
+            "DIRECTED",
+            [
+              "estimate"
+            ]
+          ],
+          [
+            [
+              "cohort"
+            ],
+            "DIRECTED",
+            [
+              "estimate"
+            ]
+          ],
+          [
+            [
+              "residual"
+            ],
+            "DIRECTED",
+            [
+              "estimate"
+            ]
+          ],
+          [
+            [
+              "Z"
+            ],
+            "DIRECTED",
+            [
+              "estimate"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "estimate"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "remaining"
+            ]
+          ],
+          [
+            [
+              "estimate"
+            ],
+            "DIRECTED",
+            [
+              "deploy"
+            ]
+          ]
+        ],
+        "horizon": 6,
+        "name": "Replication allocation with shared cohorts",
+        "parameters": {
+          "budget": 6,
+          "claim_count": 3,
+          "cohort_count": 3,
+          "context_count": 2,
+          "deployment_threshold": 0.2,
+          "lab_count": 2,
+          "new_sample_cost": 3,
+          "reanalysis_cost": 1,
+          "stop_cost": 0,
+          "target_assessment_cost": 4
+        }
+      },
+      "identifiers": {
+        "action": "term-action",
+        "estimate": "term-observation",
+        "theta": "term-hidden-state"
+      },
+      "local_roles": [
+        "Z",
+        "cohort",
+        "delta",
+        "deploy",
+        "lab",
+        "remaining",
+        "residual",
+        "target"
+      ],
+      "original_labels": {},
+      "sha256": "aebf4ad4ee6a496ea94cc0da0c5ccae7350de37aa23198e60aae964c10bd3b5c"
+    },
+    "models/v2.gnn.md": {
+      "graph": {
+        "annotations": {
+          "action": "Action",
+          "calendar": "Time",
+          "deploy": "Action",
+          "effects": "HiddenState",
+          "report": "Observation"
+        },
+        "axes": {
+          "action": [
+            1
+          ],
+          "calendar": [
+            1
+          ],
+          "deploy": [
+            2
+          ],
+          "effects": [
+            2
+          ],
+          "historical_shock": [
+            2
+          ],
+          "overlap": [
+            1
+          ],
+          "remaining": [
+            1
+          ],
+          "report": [
+            1
+          ],
+          "utility": [
+            1
+          ]
+        },
+        "edges": [
+          [
+            [
+              "effects"
+            ],
+            "DIRECTED",
+            [
+              "report"
+            ]
+          ],
+          [
+            [
+              "historical_shock"
+            ],
+            "DIRECTED",
+            [
+              "report"
+            ]
+          ],
+          [
+            [
+              "overlap"
+            ],
+            "DIRECTED",
+            [
+              "report"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "report"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "remaining"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "calendar"
+            ]
+          ],
+          [
+            [
+              "report"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "remaining"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "calendar"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "report"
+            ],
+            "DIRECTED",
+            [
+              "deploy"
+            ]
+          ],
+          [
+            [
+              "deploy"
+            ],
+            "DIRECTED",
+            [
+              "utility"
+            ]
+          ],
+          [
+            [
+              "effects"
+            ],
+            "DIRECTED",
+            [
+              "utility"
+            ]
+          ],
+          [
+            [
+              "remaining"
+            ],
+            "DIRECTED",
+            [
+              "utility"
+            ]
+          ]
+        ],
+        "horizon": 4,
+        "name": "Research funding with overlap and disrupted delivery",
+        "parameters": {
+          "credits": 4,
+          "deadline": 4,
+          "historical_loading": 0.18,
+          "shared_loading": 0.2,
+          "threshold": 0.2,
+          "utility_charge": 0.025
+        }
+      },
+      "identifiers": {
+        "action": "term-action",
+        "calendar": "term-time",
+        "deploy": "term-action",
+        "effects": "term-hidden-state",
+        "report": "term-observation"
+      },
+      "local_roles": [
+        "historical_shock",
+        "overlap",
+        "remaining",
+        "utility"
+      ],
+      "original_labels": {},
+      "sha256": "9ad2dfb5bed7e2f8d54c65ca401856b6f21dcc87ca4acd23d2178ea299c33eb6"
+    }
+  },
+  "finite_law": {
+    "action_report_state": [
+      [
+        [
+          0.88508,
+          0.60844
+        ],
+        [
+          0.08892000000000003,
+          0.36556
+        ],
+        [
+          0.026000000000000002,
+          0.026000000000000002
+        ]
+      ],
+      [
+        [
+          0.731,
+          0.136
+        ],
+        [
+          0.11900000000000001,
+          0.714
+        ],
+        [
+          0.15,
+          0.15
+        ]
+      ],
+      [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    ],
+    "comparison": "strict improvement greater than 1e-14 nats",
+    "first": {
+      "information_nats": 0.0572798074382,
+      "posterior": [
+        [
+          0.694680222504035,
+          0.3053197774959649
+        ],
+        [
+          0.27560240963855426,
+          0.7243975903614457
+        ],
+        [
+          0.6100000000000001,
+          0.39
+        ]
+      ],
+      "predictive": [
+        0.7771904000000001,
+        0.19680960000000003,
+        0.026000000000000002
+      ]
+    },
+    "last": {
+      "information_nats": 0.2205179437454,
+      "posterior": [
+        [
+          0.8936967632027256,
+          0.10630323679727428
+        ],
+        [
+          0.20677966101694917,
+          0.7932203389830509
+        ],
+        [
+          0.61,
+          0.39
+        ]
+      ],
+      "predictive": [
+        0.49895,
+        0.35105,
+        0.15
+      ]
+    },
+    "policy": [
+      0.24399145434559014,
+      0.6091051038839493,
+      0.14690344177046055
+    ],
+    "reachable_checks": 24,
+    "report_state_action": [
+      [
+        [
+          0.88508,
+          0.731,
+          0.0
+        ],
+        [
+          0.60844,
+          0.136,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.08892000000000003,
+          0.11900000000000001,
+          0.0
+        ],
+        [
+          0.36556,
+          0.714,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.026000000000000002,
+          0.15,
+          1.0
+        ],
+        [
+          0.026000000000000002,
+          0.15,
+          1.0
+        ]
+      ]
+    ],
+    "scales": 6,
+    "zero_mass_policy": "no contribution"
+  },
+  "upstream": {
+    "Active_Inference_Ontology": "2e87cb3659eab765386222c33b5b7d880ca36583",
+    "Generalized_Notation_Notation": "4c249ce89d8375ee3f67afbdad30bfee704cec63",
+    "fep_formal": "a1088835807114d014fa5dc8752d8747805d4485"
+  }
+}

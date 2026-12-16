@@ -1,0 +1,366 @@
+{
+  "compliance": {
+    "errors": [],
+    "valid": true
+  },
+  "compliant": true,
+  "extraction": {
+    "A_matrix": null,
+    "B_matrix": null,
+    "C_vector": null,
+    "D_vector": null,
+    "E_vector": null,
+    "action_variables": [],
+    "adapter_notes": [],
+    "connections": [
+      [
+        "cohort_overlap",
+        ">",
+        "funding_reports"
+      ],
+      [
+        "funding_reports",
+        ">",
+        "deployment_choice"
+      ],
+      [
+        "deployment_choice",
+        ">",
+        "outcome"
+      ],
+      [
+        "cohort_overlap",
+        ">",
+        "outcome"
+      ]
+    ],
+    "control_factors": [],
+    "dimension_provenance": {
+      "num_actions": {
+        "source": "default",
+        "value": 3
+      },
+      "num_observations": {
+        "source": "default",
+        "value": 3
+      },
+      "num_states": {
+        "source": "default",
+        "value": 3
+      },
+      "num_timesteps": {
+        "source": "default",
+        "value": null
+      }
+    },
+    "equations": "funding_reports=observe(cohort_overlap)\ndeployment_choice=decide(funding_reports)\noutcome=score(cohort_overlap,deployment_choice)",
+    "extraction_schema_version": "1.0.0",
+    "gnn_section": "ActInfPOMDP",
+    "gnn_version": "2026.12.12",
+    "initial_parameterization": {
+      "audit_delay": 1,
+      "audit_price": 0.005,
+      "deadline": 3,
+      "deployment_threshold": 0.4,
+      "fresh_price": 0.13,
+      "fresh_signal": 0.2,
+      "historical_signal": 0.18,
+      "overlap_prevalence": 0.5,
+      "reuse_price": 0.02,
+      "reuse_signal": 0.12,
+      "shock": 0.32
+    },
+    "matrices": {},
+    "matrix_provenance": {},
+    "model_annotation": "When is an overlap audit worth buying before selecting a replication source? Evaluate the net expected value of access to an audit-conditioned replication source. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "model_kind": "discrete",
+    "model_name": "Priced and delayed overlap audits",
+    "model_parameters": {},
+    "num_actions": 3,
+    "num_control_factors": 0,
+    "num_observation_modalities": 1,
+    "num_observations": 3,
+    "num_state_factors": 0,
+    "num_states": 3,
+    "num_timesteps": null,
+    "observation_modalities": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "outcome",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "observation_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "type": "float"
+      }
+    ],
+    "ontology_mapping": {
+      "cohort_overlap": "HiddenState",
+      "deployment_choice": "Action",
+      "funding_reports": "Observation",
+      "outcome": "Outcome"
+    },
+    "passive_model": false,
+    "state_factors": [],
+    "state_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "cohort_overlap",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "funding_reports",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "deployment_choice",
+        "type": "float"
+      }
+    ],
+    "time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+  },
+  "extraction_errors": [],
+  "gnn": {
+    "commit": "65363ceda82a1ee5e048e307bef96078de625829",
+    "version": "2026.12.12"
+  },
+  "model": {
+    "annotation": "When is an overlap audit worth buying before selecting a replication source? Evaluate the net expected value of access to an audit-conditioned replication source. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "connections": [
+      {
+        "sources": [
+          "cohort_overlap"
+        ],
+        "targets": [
+          "funding_reports"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "funding_reports"
+        ],
+        "targets": [
+          "deployment_choice"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "deployment_choice"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "cohort_overlap"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      }
+    ],
+    "gnn_section": "ActInfPOMDP",
+    "name": "Priced and delayed overlap audits",
+    "ontology": {
+      "cohort_overlap": "HiddenState",
+      "deployment_choice": "Action",
+      "funding_reports": "Observation",
+      "outcome": "Outcome"
+    },
+    "parameters": [
+      {
+        "name": "overlap_prevalence",
+        "section": "InitialParameterization",
+        "value": 0.5
+      },
+      {
+        "name": "audit_price",
+        "section": "InitialParameterization",
+        "value": 0.005
+      },
+      {
+        "name": "audit_delay",
+        "section": "InitialParameterization",
+        "value": 1
+      },
+      {
+        "name": "deadline",
+        "section": "InitialParameterization",
+        "value": 3
+      },
+      {
+        "name": "shock",
+        "section": "InitialParameterization",
+        "value": 0.32
+      },
+      {
+        "name": "historical_signal",
+        "section": "InitialParameterization",
+        "value": 0.18
+      },
+      {
+        "name": "reuse_signal",
+        "section": "InitialParameterization",
+        "value": 0.12
+      },
+      {
+        "name": "fresh_signal",
+        "section": "InitialParameterization",
+        "value": 0.2
+      },
+      {
+        "name": "reuse_price",
+        "section": "InitialParameterization",
+        "value": 0.02
+      },
+      {
+        "name": "fresh_price",
+        "section": "InitialParameterization",
+        "value": 0.13
+      },
+      {
+        "name": "deployment_threshold",
+        "section": "InitialParameterization",
+        "value": 0.4
+      }
+    ],
+    "section_order": [
+      "GNNSection",
+      "GNNVersionAndFlags",
+      "ModelName",
+      "ModelAnnotation",
+      "StateSpaceBlock",
+      "Connections",
+      "InitialParameterization",
+      "Equations",
+      "Time",
+      "ActInfOntologyAnnotation",
+      "Footer"
+    ],
+    "sections": {
+      "Equations": "funding_reports=observe(cohort_overlap)\ndeployment_choice=decide(funding_reports)\noutcome=score(cohort_overlap,deployment_choice)",
+      "Footer": "The episode unfolds inside the declared operators. This graph describes the information available at their boundaries.",
+      "Time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+    },
+    "variables": [
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "cohort_overlap",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "funding_reports",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "deployment_choice",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "var_type": "observation"
+      }
+    ],
+    "version_flags": "GNN v1"
+  },
+  "model_kinds": [
+    "structural"
+  ],
+  "model_kinds_error": null,
+  "ontology_resolution": {
+    "labels": {
+      "Action": {
+        "identifier": "term-action",
+        "ontology_term": "Action",
+        "status": "resolved"
+      },
+      "HiddenState": {
+        "identifier": "term-hidden-state",
+        "ontology_term": "Hidden State",
+        "status": "resolved"
+      },
+      "Observation": {
+        "identifier": "term-observation",
+        "ontology_term": "Observation",
+        "status": "resolved"
+      },
+      "Outcome": {
+        "identifier": null,
+        "ontology_term": null,
+        "status": "not_declared"
+      }
+    },
+    "pin_commit": "ad808b12d51ec990227d52c528f62db36dfd54bc",
+    "problem": null,
+    "release": "v5",
+    "sha256": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+    "verified": true
+  },
+  "parse": {
+    "errors": [],
+    "success": true,
+    "warnings": []
+  },
+  "schema": "gnn-model-record/v1",
+  "source": {
+    "bytes": 1343,
+    "name": "model.gnn.md",
+    "sha256": "sha256:077ebb4bf7136e6884a46aac87bd4df2aea9ba318b8fde8bb0c8d468c6503713"
+  },
+  "typecheck": {
+    "errors": [],
+    "valid": true,
+    "warnings": []
+  }
+}

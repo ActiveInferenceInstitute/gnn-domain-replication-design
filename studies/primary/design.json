@@ -1,0 +1,40 @@
+{
+  "action": "deployment_choice",
+  "baseline": "fixed_source",
+  "direction": "max",
+  "latent": "cohort_overlap",
+  "limitation": "Binary evidence and an exact overlap audit simplify actual procurement and reporting.",
+  "mechanism": "Evaluate the net expected value of access to an audit-conditioned replication source.",
+  "name": "Priced and delayed overlap audits",
+  "observation": "funding_reports",
+  "parameters": {
+    "audit_delay": 1,
+    "audit_price": 0.005,
+    "deadline": 3,
+    "deployment_threshold": 0.4,
+    "fresh_price": 0.13,
+    "fresh_signal": 0.2,
+    "historical_signal": 0.18,
+    "overlap_prevalence": 0.5,
+    "reuse_price": 0.02,
+    "reuse_signal": 0.12,
+    "shock": 0.32
+  },
+  "proposal": "priced_audit",
+  "question": "When is an overlap audit worth buying before selecting a replication source?",
+  "recovery": "Brier loss on the sign of the true deployment effect.",
+  "settings": {
+    "development": {},
+    "mechanism": {
+      "audit_price": 0.0,
+      "overlap_prevalence": 0.66
+    },
+    "stress": {
+      "audit_delay": 3,
+      "audit_price": 0.07,
+      "overlap_prevalence": 0.85
+    }
+  },
+  "stress": "Increase high-overlap prevalence, charge more for an audit, and delay its release.",
+  "unit": "net deployment utility per funding decision"
+}

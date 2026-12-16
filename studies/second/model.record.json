@@ -1,0 +1,360 @@
+{
+  "compliance": {
+    "errors": [],
+    "valid": true
+  },
+  "compliant": true,
+  "extraction": {
+    "A_matrix": null,
+    "B_matrix": null,
+    "C_vector": null,
+    "D_vector": null,
+    "E_vector": null,
+    "action_variables": [],
+    "adapter_notes": [],
+    "connections": [
+      [
+        "population_effect",
+        ">",
+        "site_disclosures"
+      ],
+      [
+        "site_disclosures",
+        ">",
+        "population_deployment"
+      ],
+      [
+        "population_deployment",
+        ">",
+        "outcome"
+      ],
+      [
+        "population_effect",
+        ">",
+        "outcome"
+      ]
+    ],
+    "control_factors": [],
+    "dimension_provenance": {
+      "num_actions": {
+        "source": "default",
+        "value": 3
+      },
+      "num_observations": {
+        "source": "default",
+        "value": 3
+      },
+      "num_states": {
+        "source": "default",
+        "value": 3
+      },
+      "num_timesteps": {
+        "source": "default",
+        "value": null
+      }
+    },
+    "equations": "site_disclosures=observe(population_effect)\npopulation_deployment=decide(site_disclosures)\noutcome=score(population_effect,population_deployment)",
+    "extraction_schema_version": "1.0.0",
+    "gnn_section": "ActInfPOMDP",
+    "gnn_version": "2026.12.12",
+    "initial_parameterization": {
+      "deployment_threshold": 0.15,
+      "heterogeneity": 0.28,
+      "negative_report_gap": 0.1,
+      "policy_publish_negative": 0.3,
+      "publish_negative": 0.3,
+      "publish_positive": 0.9,
+      "signal": 0.22,
+      "sites": 14
+    },
+    "matrices": {},
+    "matrix_provenance": {},
+    "model_annotation": "Does modeling the disclosure pattern of registered sites improve generalization decisions? Treat missing reports as observations using calibrated site-specific disclosure rates. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "model_kind": "discrete",
+    "model_name": "Registry-aware multisite replication",
+    "model_parameters": {},
+    "num_actions": 3,
+    "num_control_factors": 0,
+    "num_observation_modalities": 1,
+    "num_observations": 3,
+    "num_state_factors": 1,
+    "num_states": 3,
+    "num_timesteps": null,
+    "observation_modalities": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "outcome",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "observation_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "type": "float"
+      }
+    ],
+    "ontology_mapping": {
+      "outcome": "Outcome",
+      "population_deployment": "Action",
+      "population_effect": "HiddenState",
+      "site_disclosures": "Observation"
+    },
+    "passive_model": false,
+    "state_factors": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 1,
+        "name": "site_disclosures",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "state_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "population_effect",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "site_disclosures",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "population_deployment",
+        "type": "float"
+      }
+    ],
+    "time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+  },
+  "extraction_errors": [],
+  "gnn": {
+    "commit": "65363ceda82a1ee5e048e307bef96078de625829",
+    "version": "2026.12.12"
+  },
+  "model": {
+    "annotation": "Does modeling the disclosure pattern of registered sites improve generalization decisions? Treat missing reports as observations using calibrated site-specific disclosure rates. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "connections": [
+      {
+        "sources": [
+          "population_effect"
+        ],
+        "targets": [
+          "site_disclosures"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "site_disclosures"
+        ],
+        "targets": [
+          "population_deployment"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "population_deployment"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "population_effect"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      }
+    ],
+    "gnn_section": "ActInfPOMDP",
+    "name": "Registry-aware multisite replication",
+    "ontology": {
+      "outcome": "Outcome",
+      "population_deployment": "Action",
+      "population_effect": "HiddenState",
+      "site_disclosures": "Observation"
+    },
+    "parameters": [
+      {
+        "name": "sites",
+        "section": "InitialParameterization",
+        "value": 14
+      },
+      {
+        "name": "signal",
+        "section": "InitialParameterization",
+        "value": 0.22
+      },
+      {
+        "name": "heterogeneity",
+        "section": "InitialParameterization",
+        "value": 0.28
+      },
+      {
+        "name": "publish_positive",
+        "section": "InitialParameterization",
+        "value": 0.9
+      },
+      {
+        "name": "publish_negative",
+        "section": "InitialParameterization",
+        "value": 0.3
+      },
+      {
+        "name": "policy_publish_negative",
+        "section": "InitialParameterization",
+        "value": 0.3
+      },
+      {
+        "name": "negative_report_gap",
+        "section": "InitialParameterization",
+        "value": 0.1
+      },
+      {
+        "name": "deployment_threshold",
+        "section": "InitialParameterization",
+        "value": 0.15
+      }
+    ],
+    "section_order": [
+      "GNNSection",
+      "GNNVersionAndFlags",
+      "ModelName",
+      "ModelAnnotation",
+      "StateSpaceBlock",
+      "Connections",
+      "InitialParameterization",
+      "Equations",
+      "Time",
+      "ActInfOntologyAnnotation",
+      "Footer"
+    ],
+    "sections": {
+      "Equations": "site_disclosures=observe(population_effect)\npopulation_deployment=decide(site_disclosures)\noutcome=score(population_effect,population_deployment)",
+      "Footer": "The episode unfolds inside the declared operators. This graph describes the information available at their boundaries.",
+      "Time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+    },
+    "variables": [
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "population_effect",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "site_disclosures",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "population_deployment",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "var_type": "observation"
+      }
+    ],
+    "version_flags": "GNN v1"
+  },
+  "model_kinds": [
+    "structural"
+  ],
+  "model_kinds_error": null,
+  "ontology_resolution": {
+    "labels": {
+      "Action": {
+        "identifier": "term-action",
+        "ontology_term": "Action",
+        "status": "resolved"
+      },
+      "HiddenState": {
+        "identifier": "term-hidden-state",
+        "ontology_term": "Hidden State",
+        "status": "resolved"
+      },
+      "Observation": {
+        "identifier": "term-observation",
+        "ontology_term": "Observation",
+        "status": "resolved"
+      },
+      "Outcome": {
+        "identifier": null,
+        "ontology_term": null,
+        "status": "not_declared"
+      }
+    },
+    "pin_commit": "ad808b12d51ec990227d52c528f62db36dfd54bc",
+    "problem": null,
+    "release": "v5",
+    "sha256": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+    "verified": true
+  },
+  "parse": {
+    "errors": [],
+    "success": true,
+    "warnings": []
+  },
+  "schema": "gnn-model-record/v1",
+  "source": {
+    "bytes": 1378,
+    "name": "model.gnn.md",
+    "sha256": "sha256:9f7d24d5f5e967ecc7166548cf4c7cdec93b0a2bf798700de39b6c6e5e4a14bf"
+  },
+  "typecheck": {
+    "errors": [],
+    "valid": true,
+    "warnings": []
+  }
+}

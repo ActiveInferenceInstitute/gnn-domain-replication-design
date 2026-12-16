@@ -1,0 +1,171 @@
+{
+  "gnn_sha256": "9ad2dfb5bed7e2f8d54c65ca401856b6f21dcc87ca4acd23d2178ea299c33eb6",
+  "implementation_sha256": "a9b974aa93724406302554ee5e706f81c861eeff0f6036e7096eab1aadfd521d",
+  "ledger": {
+    "evaluator.jsonl": "10b7f5e5d854d9973115e45f5d7cc5534ef0a2818b2f9e49804e81b6d2f8e1c7",
+    "trials.jsonl": "103909eec02869600bc004e710cf7466be063bfd65632f20ede6329b1d5cf4bf"
+  },
+  "methods_sha256": "3ca5eb6e0f59171b6af1d0db55f63d819c1689c46868f277aa4855a4271eaa03",
+  "microcase": {
+    "half_overlap_covariance": 0.02,
+    "half_overlap_marginal": 0.68,
+    "missing_total_variation": 0.0
+  },
+  "phases": {
+    "development": {
+      "contrast": {
+        "adverse": 18,
+        "favorable": 2,
+        "max": 0.8,
+        "mean": -0.043359375,
+        "min": -1.2,
+        "se": 0.03649123595,
+        "ties": 44
+      },
+      "n": 64,
+      "recovery": {
+        "adaptive": {
+          "max": 0.70246359568,
+          "mean": 0.12327917314,
+          "min": 0.020904224514,
+          "se": 0.018412002672
+        },
+        "fixed": {
+          "max": 0.70246359568,
+          "mean": 0.1242706039,
+          "min": 0.020904224514,
+          "se": 0.017878105642
+        },
+        "independent": {
+          "max": 0.70246359568,
+          "mean": 0.12423428996,
+          "min": 0.016860609533,
+          "se": 0.017998565022
+        },
+        "replan": {
+          "max": 0.70246359568,
+          "mean": 0.1214916936,
+          "min": 0.020904224514,
+          "se": 0.018016408319
+        }
+      },
+      "scores": {
+        "adaptive": {
+          "max": 1.5,
+          "mean": 0.39453125,
+          "min": -1.3,
+          "se": 0.078851716776
+        },
+        "fixed": {
+          "max": 1.5,
+          "mean": 0.437890625,
+          "min": -1.275,
+          "se": 0.070594380275
+        },
+        "independent": {
+          "max": 1.5,
+          "mean": 0.437890625,
+          "min": -1.275,
+          "se": 0.070594380275
+        },
+        "replan": {
+          "max": 1.5,
+          "mean": 0.430859375,
+          "min": -1.3,
+          "se": 0.076915724686
+        }
+      }
+    },
+    "heldout": {
+      "contrast": {
+        "adverse": 37,
+        "favorable": 44,
+        "max": 2.0,
+        "mean": 0.0029296875,
+        "min": -1.225,
+        "se": 0.032209221578,
+        "ties": 47
+      },
+      "n": 128,
+      "recovery": {
+        "adaptive": {
+          "max": 0.7057928441,
+          "mean": 0.15759961977,
+          "min": 0.020904224514,
+          "se": 0.012882188075
+        },
+        "fixed": {
+          "max": 0.70246359568,
+          "mean": 0.15041859797,
+          "min": 0.020904224514,
+          "se": 0.010938252767
+        },
+        "independent": {
+          "max": 0.70246359568,
+          "mean": 0.14993464541,
+          "min": 0.016860609533,
+          "se": 0.011047657512
+        },
+        "replan": {
+          "max": 0.78936166824,
+          "mean": 0.14343739355,
+          "min": 0.020904224514,
+          "se": 0.012058631309
+        }
+      },
+      "scores": {
+        "adaptive": {
+          "max": 1.5,
+          "mean": 0.34140625,
+          "min": -2.5,
+          "se": 0.05928909911
+        },
+        "fixed": {
+          "max": 1.5,
+          "mean": 0.3384765625,
+          "min": -2.5,
+          "se": 0.057685439981
+        },
+        "independent": {
+          "max": 1.5,
+          "mean": 0.3384765625,
+          "min": -2.5,
+          "se": 0.057685439981
+        },
+        "replan": {
+          "max": 1.5,
+          "mean": 0.3384765625,
+          "min": -1.3,
+          "se": 0.063376544271
+        }
+      }
+    }
+  },
+  "schema": "gnn-generative/2",
+  "spec": {
+    "baseline": "fixed",
+    "development": "standard-delivery",
+    "direction": "max",
+    "finding": "Matched finite worlds compare a contingent funding policy with the best fixed covariance-aware schedule.",
+    "heldout": "disrupted-delivery",
+    "limitation": "Binary endpoints, finite overlap regimes and hypothetical cost and delay schedules provide a design control. This is a synthetic deployment utility.",
+    "parameters": {
+      "credits": 4,
+      "deadline": 4,
+      "historical_loading": 0.18,
+      "shared_loading": 0.2,
+      "threshold": 0.2,
+      "utility_charge": 0.025
+    },
+    "proposal": "adaptive",
+    "question": "What is the deployment value of adapting purchases when historical cohort overlap is uncertain?",
+    "roles": {
+      "action": "Action",
+      "calendar": "Time",
+      "deploy": "Action",
+      "effects": "HiddenState",
+      "report": "Observation"
+    },
+    "unit": "net deployment utility per world"
+  }
+}

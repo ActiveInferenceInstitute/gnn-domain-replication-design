@@ -1,0 +1,12 @@
+{
+  "development": {},
+  "mechanism": {
+    "audit_price": 0.0,
+    "overlap_prevalence": 0.66
+  },
+  "stress": {
+    "audit_delay": 3,
+    "audit_price": 0.07,
+    "overlap_prevalence": 0.85
+  }
+}

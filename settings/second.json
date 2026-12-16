@@ -1,0 +1,12 @@
+{
+  "development": {},
+  "mechanism": {
+    "negative_report_gap": 0.0,
+    "policy_publish_negative": 0.9,
+    "publish_negative": 0.9
+  },
+  "stress": {
+    "heterogeneity": 0.52,
+    "publish_negative": 0.13
+  }
+}

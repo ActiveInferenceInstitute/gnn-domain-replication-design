@@ -1,0 +1,60 @@
+{
+  "case": "02-replication",
+  "connections": 12,
+  "horizon": 1,
+  "name": "Replication allocation",
+  "parameters": {
+    "copy_probability": 0.48,
+    "fresh_cost": 0.102,
+    "fresh_missing": 0.15,
+    "fresh_no": 0.16,
+    "fresh_yes": 0.86,
+    "precision": 12.0,
+    "prior_yes": 0.61,
+    "repeat_cost": 0.015,
+    "repeat_missing": 0.05,
+    "repeat_no": 0.26,
+    "repeat_yes": 0.82
+  },
+  "reader_commit": "574a43ed25670d52e1e6c0a8418ab25cb2f47041",
+  "repository": "gnn-replication",
+  "sha256": "0b3dd0b6cb05125e67c3b36744921c05c6905aed368da699cbab5a03788fec97",
+  "shapes": {
+    "A": [
+      3,
+      2,
+      3
+    ],
+    "B": [
+      2,
+      2
+    ],
+    "C": [
+      3
+    ],
+    "D": [
+      2
+    ],
+    "E": [
+      3
+    ],
+    "G": [
+      3
+    ],
+    "K": [
+      3
+    ],
+    "o": [
+      3
+    ],
+    "q_pi": [
+      3
+    ],
+    "s": [
+      2
+    ],
+    "u": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,802 @@
+{
+  "conditions": [
+    {
+      "alpha_variance": 0.32633856715014464,
+      "changed": 7,
+      "max_loss": 0.03230387383221997,
+      "mean_loss": 0.007837538138189996,
+      "weight": 0,
+      "worlds": [
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-beta",
+            "target-gamma"
+          ],
+          "loss": 0.02625943589440985,
+          "planner_gain": 0.19190372730464364,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 0
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.008365916264116119,
+          "planner_gain": 0.21008978235038608,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 1
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-gamma"
+          ],
+          "loss": 0.0026619857408425596,
+          "planner_gain": 0.17374854407678672,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma"
+          ],
+          "seed": 2
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.003229251258721505,
+          "planner_gain": 0.13128529231993746,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 3
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.03230387383221997,
+          "planner_gain": 0.14253842671328196,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 4
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.00045171478365438333,
+          "planner_gain": 0.14747507300425236,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 5
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.005103203607935564,
+          "planner_gain": 0.17201805888451296,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 6
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.09709222009168222,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 7
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.14771868091069698,
+          "reference": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 8
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.06922802449833945,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "alpha_variance": 0.33861518794230555,
+      "changed": 5,
+      "max_loss": 0.02625943589440985,
+      "mean_loss": 0.0040968303941744414,
+      "weight": 0.25,
+      "worlds": [
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-beta",
+            "target-gamma"
+          ],
+          "loss": 0.02625943589440985,
+          "planner_gain": 0.18473082100569838,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 0
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.008365916264116119,
+          "planner_gain": 0.18847164115878867,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 1
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-gamma"
+          ],
+          "loss": 0.0026619857408425596,
+          "planner_gain": 0.17709451239110396,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma"
+          ],
+          "seed": 2
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.003229251258721505,
+          "planner_gain": 0.12800284252865285,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 3
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.1411306154777073,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 4
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.00045171478365438333,
+          "planner_gain": 0.14526253927836602,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 5
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.1763237938471322,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 6
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.10092978605690825,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 7
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.14936762765450787,
+          "reference": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 8
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.0636384801091591,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "alpha_variance": 0.34941389599604844,
+      "changed": 3,
+      "max_loss": 0.008365916264116119,
+      "mean_loss": 0.0008913358785587217,
+      "weight": 0.5,
+      "worlds": [
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.18412647540339508,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 0
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.008365916264116119,
+          "planner_gain": 0.16823106224596862,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 1
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.16761251916505948,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma"
+          ],
+          "seed": 2
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 9.572773781671429e-05,
+          "planner_gain": 0.1262232965423663,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 3
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.14259502633348897,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 4
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.00045171478365438333,
+          "planner_gain": 0.1446556925302084,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 5
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.1822424245352972,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 6
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.1050115355790511,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 7
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.15173092772429025,
+          "reference": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 8
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.05843507876012817,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "alpha_variance": 0.35898430307036344,
+      "changed": 2,
+      "max_loss": 0.0057033525452045986,
+      "mean_loss": 0.0005799080283021313,
+      "weight": 0.75,
+      "worlds": [
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.19252471124119255,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 0
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.0057033525452045986,
+          "planner_gain": 0.1507640751853718,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 1
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.16105072940541598,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma"
+          ],
+          "seed": 2
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 9.572773781671429e-05,
+          "planner_gain": 0.12500982386386905,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 3
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.14588519174153006,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 4
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.14569682616088073,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 5
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.1885467081720487,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 6
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.10962915835849785,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 7
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.15503533626516697,
+          "reference": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 8
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.053220444041360365,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "alpha_variance": 0.367518039741526,
+      "changed": 0,
+      "max_loss": 0.0,
+      "mean_loss": 0.0,
+      "weight": 1,
+      "worlds": [
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.2070408306958914,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 0
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.1396468013961084,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 1
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.15684744997533373,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-gamma"
+          ],
+          "seed": 2
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.12402322470135271,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 3
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.15256916085697442,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 4
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.14908115671556593,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 5
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.19608719864256627,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 6
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.11685834840009102,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 7
+        },
+        {
+          "chosen": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.1605964939903287,
+          "reference": [
+            "reanalyze-alpha",
+            "reanalyze-gamma",
+            "target-alpha"
+          ],
+          "seed": 8
+        },
+        {
+          "chosen": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "loss": 0.0,
+          "planner_gain": 0.047860169713494966,
+          "reference": [
+            "reanalyze-beta",
+            "reanalyze-gamma",
+            "target-beta"
+          ],
+          "seed": 9
+        }
+      ]
+    }
+  ],
+  "finding": "Ignoring shared cohort error changed 7 of 10 fixed plans. Retaining three quarters of the shared variance changed 2. The mean reference loss at zero sharing was 0.007838 effect units.",
+  "limitation": "The comparison prices purchases under the original covariance using the same ten simulated histories.",
+  "question": "Does an intermediate shared-error model recover the full-covariance funding plan?"
+}

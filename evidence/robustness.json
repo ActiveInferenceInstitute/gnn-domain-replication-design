@@ -1,0 +1,417 @@
+{
+  "contrasts": {
+    "Adaptive - fixed": {
+      "leave_one_out": [
+        {
+          "mean_difference": 0.032768958067,
+          "omitted_seed": 0
+        },
+        {
+          "mean_difference": 0.087011990143,
+          "omitted_seed": 1
+        },
+        {
+          "mean_difference": 0.083194192601,
+          "omitted_seed": 2
+        },
+        {
+          "mean_difference": 0.084811068921,
+          "omitted_seed": 3
+        },
+        {
+          "mean_difference": 0.040805560275,
+          "omitted_seed": 4
+        },
+        {
+          "mean_difference": 0.083194192601,
+          "omitted_seed": 5
+        },
+        {
+          "mean_difference": 0.083194192601,
+          "omitted_seed": 6
+        },
+        {
+          "mean_difference": 0.087379192999,
+          "omitted_seed": 7
+        },
+        {
+          "mean_difference": 0.083194192601,
+          "omitted_seed": 8
+        },
+        {
+          "mean_difference": 0.083194192601,
+          "omitted_seed": 9
+        }
+      ],
+      "left": "adaptive",
+      "mean_difference": 0.074874773341,
+      "minimum_omission_sets": [
+        {
+          "mean_difference": -0.010822133542,
+          "omitted_seeds": [
+            0,
+            4
+          ]
+        }
+      ],
+      "minimum_omissions_to_erase": 2,
+      "paired_worlds": [
+        {
+          "difference": 0.4538271108099112,
+          "left_log_loss": 1.3083899525770508,
+          "right_log_loss": 0.8545628417671396,
+          "seed": 0
+        },
+        {
+          "difference": -0.034360177880507714,
+          "left_log_loss": 0.268776259134394,
+          "right_log_loss": 0.3031364370149017,
+          "seed": 1
+        },
+        {
+          "difference": 0.0,
+          "left_log_loss": 1.0006548908158137,
+          "right_log_loss": 1.0006548908158137,
+          "seed": 2
+        },
+        {
+          "difference": -0.014551886874400566,
+          "left_log_loss": 0.37032400160479345,
+          "right_log_loss": 0.384875888479194,
+          "seed": 3
+        },
+        {
+          "difference": 0.38149769093308616,
+          "left_log_loss": 0.7930960157648715,
+          "right_log_loss": 0.4115983248317854,
+          "seed": 4
+        },
+        {
+          "difference": 0.0,
+          "left_log_loss": 1.367810143952787,
+          "right_log_loss": 1.367810143952787,
+          "seed": 5
+        },
+        {
+          "difference": 0.0,
+          "left_log_loss": 0.4134602685498437,
+          "right_log_loss": 0.4134602685498437,
+          "seed": 6
+        },
+        {
+          "difference": -0.037665003577143696,
+          "left_log_loss": 0.40172032165114696,
+          "right_log_loss": 0.43938532522829066,
+          "seed": 7
+        },
+        {
+          "difference": 0.0,
+          "left_log_loss": 1.3760227141448491,
+          "right_log_loss": 1.3760227141448491,
+          "seed": 8
+        },
+        {
+          "difference": 0.0,
+          "left_log_loss": 0.5966461293851263,
+          "right_log_loss": 0.5966461293851263,
+          "seed": 9
+        }
+      ],
+      "right": "fixed",
+      "spend_per_world": 6,
+      "tied_worlds": 5,
+      "worlds_favoring_left": 3,
+      "worlds_favoring_right": 2
+    },
+    "Fixed - independent": {
+      "leave_one_out": [
+        {
+          "mean_difference": -0.041073628509,
+          "omitted_seed": 0
+        },
+        {
+          "mean_difference": -0.10447291661,
+          "omitted_seed": 1
+        },
+        {
+          "mean_difference": -0.073379225916,
+          "omitted_seed": 2
+        },
+        {
+          "mean_difference": -0.078027650793,
+          "omitted_seed": 3
+        },
+        {
+          "mean_difference": -0.107753892892,
+          "omitted_seed": 4
+        },
+        {
+          "mean_difference": -0.07617847829,
+          "omitted_seed": 5
+        },
+        {
+          "mean_difference": -0.09035664923,
+          "omitted_seed": 6
+        },
+        {
+          "mean_difference": -0.096763643918,
+          "omitted_seed": 7
+        },
+        {
+          "mean_difference": -0.112644147117,
+          "omitted_seed": 8
+        },
+        {
+          "mean_difference": -0.08247980149,
+          "omitted_seed": 9
+        }
+      ],
+      "left": "fixed",
+      "mean_difference": -0.086313003477,
+      "minimum_omission_sets": [
+        {
+          "mean_difference": 0.001511153585,
+          "omitted_seeds": [
+            0,
+            2,
+            5
+          ]
+        }
+      ],
+      "minimum_omissions_to_erase": 3,
+      "paired_worlds": [
+        {
+          "difference": -0.49346737818484043,
+          "left_log_loss": 0.8545628417671396,
+          "right_log_loss": 1.34803021995198,
+          "seed": 0
+        },
+        {
+          "difference": 0.07712621472594341,
+          "left_log_loss": 0.3031364370149017,
+          "right_log_loss": 0.2260102222889583,
+          "seed": 1
+        },
+        {
+          "difference": -0.20271700151983962,
+          "left_log_loss": 1.0006548908158137,
+          "right_log_loss": 1.2033718923356533,
+          "seed": 2
+        },
+        {
+          "difference": -0.160881177632007,
+          "left_log_loss": 0.384875888479194,
+          "right_log_loss": 0.545757066111201,
+          "seed": 3
+        },
+        {
+          "difference": 0.10665500126165467,
+          "left_log_loss": 0.4115983248317854,
+          "right_log_loss": 0.3049433235701307,
+          "seed": 4
+        },
+        {
+          "difference": -0.17752373015565603,
+          "left_log_loss": 1.367810143952787,
+          "right_log_loss": 1.545333874108443,
+          "seed": 5
+        },
+        {
+          "difference": -0.04992019169457085,
+          "left_log_loss": 0.4134602685498437,
+          "right_log_loss": 0.46338046024441454,
+          "seed": 6
+        },
+        {
+          "difference": 0.007742760496911361,
+          "left_log_loss": 0.43938532522829066,
+          "right_log_loss": 0.4316425647313793,
+          "seed": 7
+        },
+        {
+          "difference": 0.15066728929048478,
+          "left_log_loss": 1.3760227141448491,
+          "right_log_loss": 1.2253554248543643,
+          "seed": 8
+        },
+        {
+          "difference": -0.1208118213548286,
+          "left_log_loss": 0.5966461293851263,
+          "right_log_loss": 0.7174579507399549,
+          "seed": 9
+        }
+      ],
+      "right": "independent",
+      "spend_per_world": 6,
+      "tied_worlds": 0,
+      "worlds_favoring_left": 6,
+      "worlds_favoring_right": 4
+    },
+    "Fresh - reanalysis": {
+      "leave_one_out": [
+        {
+          "mean_difference": -0.04053121112,
+          "omitted_seed": 0
+        },
+        {
+          "mean_difference": -0.091755307147,
+          "omitted_seed": 1
+        },
+        {
+          "mean_difference": -0.044403688213,
+          "omitted_seed": 2
+        },
+        {
+          "mean_difference": -0.094218404046,
+          "omitted_seed": 3
+        },
+        {
+          "mean_difference": -0.091943444038,
+          "omitted_seed": 4
+        },
+        {
+          "mean_difference": -0.049660972411,
+          "omitted_seed": 5
+        },
+        {
+          "mean_difference": -0.053263316373,
+          "omitted_seed": 6
+        },
+        {
+          "mean_difference": -0.079932573671,
+          "omitted_seed": 7
+        },
+        {
+          "mean_difference": -0.10476415555,
+          "omitted_seed": 8
+        },
+        {
+          "mean_difference": -0.089519622946,
+          "omitted_seed": 9
+        }
+      ],
+      "left": "One fresh sample",
+      "mean_difference": -0.073999269551,
+      "minimum_omission_sets": [
+        {
+          "mean_difference": 0.038374649333,
+          "omitted_seeds": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "mean_difference": 0.033743064239,
+          "omitted_seeds": [
+            0,
+            2,
+            6
+          ]
+        },
+        {
+          "mean_difference": 0.026983698842,
+          "omitted_seeds": [
+            0,
+            5,
+            6
+          ]
+        },
+        {
+          "mean_difference": 0.022004799723,
+          "omitted_seeds": [
+            2,
+            5,
+            6
+          ]
+        }
+      ],
+      "minimum_omissions_to_erase": 3,
+      "paired_worlds": [
+        {
+          "difference": -0.3752117954314542,
+          "left_log_loss": 1.0606114890828673,
+          "right_log_loss": 1.4358232845143215,
+          "seed": 0
+        },
+        {
+          "difference": 0.08580506880480615,
+          "left_log_loss": 0.4487761604782216,
+          "right_log_loss": 0.36297109167341546,
+          "seed": 1
+        },
+        {
+          "difference": -0.34035950159645745,
+          "left_log_loss": 0.9802396273817172,
+          "right_log_loss": 1.3205991289781747,
+          "seed": 2
+        },
+        {
+          "difference": 0.10797294089756948,
+          "left_log_loss": 0.6140919005905641,
+          "right_log_loss": 0.5061189596929946,
+          "seed": 3
+        },
+        {
+          "difference": 0.08749830082948407,
+          "left_log_loss": 0.5880636077551352,
+          "right_log_loss": 0.5005653069256512,
+          "seed": 4
+        },
+        {
+          "difference": -0.29304394381715526,
+          "left_log_loss": 1.8237533303655857,
+          "right_log_loss": 2.116797274182741,
+          "seed": 5
+        },
+        {
+          "difference": -0.26062284815949444,
+          "left_log_loss": 0.37140477986909115,
+          "right_log_loss": 0.6320276280285856,
+          "seed": 6
+        },
+        {
+          "difference": -0.020599532471589632,
+          "left_log_loss": 0.5487722550508525,
+          "right_log_loss": 0.5693717875224421,
+          "seed": 7
+        },
+        {
+          "difference": 0.20288470443266737,
+          "left_log_loss": 1.6271392561386493,
+          "right_log_loss": 1.424254551705982,
+          "seed": 8
+        },
+        {
+          "difference": 0.06568391099717374,
+          "left_log_loss": 1.0619668847553756,
+          "right_log_loss": 0.9962829737582019,
+          "seed": 9
+        }
+      ],
+      "right": "Three reanalyses",
+      "spend_per_world": 3,
+      "tied_worlds": 0,
+      "worlds_favoring_left": 5,
+      "worlds_favoring_right": 5
+    }
+  },
+  "finding": "At least 3 paired worlds had to be omitted to erase the fixed advantage over independent pooling, 2 to erase the fixed advantage over adaptive, and 3 to erase the fresh advantage over reanalysis.",
+  "limitation": "Targeted omission measures influence in ten simulated worlds per contrast.",
+  "panel": {
+    "caption": "Fewer necessary deletions indicate a ranking that depends more on particular paired fixture worlds.",
+    "labels": [
+      "Fixed vs pooled",
+      "Fixed vs adaptive",
+      "Fresh vs reanal."
+    ],
+    "title": "Worlds needed to erase log-loss lead",
+    "unit": "minimum omitted paired worlds",
+    "values": [
+      3,
+      2,
+      3
+    ]
+  },
+  "question": "How much do particular matched worlds drive the equal-spend forecast rankings?"
+}
