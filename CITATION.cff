@@ -1,29 +1,23 @@
 cff-version: 1.2.0
-message: Cite the software commit used for the calculation. The working manuscript
-  is a separate draft.
-title: gnn-domain-replication-design — Replication design under cohort overlap and
-  selective disclosure
+message: Cite the DOI below for the preprint. Cite the exact software version for computational reuse.
+title: gnn-domain-replication-design — Replication design under cohort overlap and selective disclosure
 type: software
 authors:
 - name: Active Inference Institute
 license: Apache-2.0
-version: 2026.12.16.dev10
-abstract: Two related questions motivate the simulations. When is an overlap audit
-  worth buying before selecting a replication source? Does modeling the disclosure
-  pattern of registered sites improve generalization decisions? What can a funder
-  gain from adapting study purchases when evidence overlaps and delivery can fail?
-  We extended a synthetic replication design with an uncertain fraction of shared
-  cohort error, a noisy provenance audit and separate cost and delivery clocks. An
-  exact finite decision tree maximizes the same net deployment utility as the best
-  fixed schedule. At one development history with two negative reports, expected value
-  is 0.13027 for the contingent policy and 0.10135 for the fixed schedule. Across
-  128 held-out disrupted-delivery worlds, the corresponding realized means are 0.34141
-  and 0.33848. The paired difference is 0.00293 with standard error 0.03221. An exact
-  control changes dependence while preserving marginal report precision, and a finite
-  proof explains why access to a report can only expand the available follow-up policies
-  under a common objective. The realized comparison remains sensitive to the menu,
-  thresholds, participation and delivery assumptions. In the second experiment, the
-  proposed rule changes the mean stress score by 0.4859 net deployment utility per
-  multisite replication relative to the comparator (paired standard error 0.05812).
-
-repository-code: "https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design"
+version: 2026.12.16
+abstract: A registry can expose overlap between samples and show which sites have yet to report. We tested the value of purchasing an overlap audit and of using an absent report as evidence in two synthetic funding problems. Each preregistered comparison used 512 fresh paired worlds. Under stress, every funding comparison tied even when the audit arrived sooner. Accounting for selective disclosure gained 0.4504 utility units per multisite replication (paired standard error 0.02791) when negative results were scarce. When negative results became easier to observe, the same model retained its earlier assumptions and the estimated advantage changed sign. Faster delivery cannot help a policy that still makes the same choice. Using silence as evidence requires a reporting model that remains calibrated when disclosure practices change.
+repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design
+date-released: '2026-12-16'
+preferred-citation:
+  type: unpublished
+  title: Replication design under cohort overlap and selective disclosure
+  authors:
+  - family-names: Friedman
+    given-names: Daniel Ari
+    affiliation: Active Inference Institute
+    orcid: https://orcid.org/0000-0001-6232-9096
+  doi: 10.5281/zenodo.25247847
+  year: 2026
+  version: 2026.12.16
+  url: https://doi.org/10.5281/zenodo.25247847
