@@ -208,7 +208,7 @@ def plate_alt(index: int) -> str:
         m = PILOT["pilot"]["means"]
         n = len(PILOT["pilot"]["seeds"])
         return (
-            f"Paired world lines and mean diamonds for predictive log loss in nats per claim across "
+            f"Paired world lines and mean markers for predictive log loss in nats per claim across "
             f"{n} matched worlds and {len(PILOT['design']['claims'])} claims: independent "
             f"{fmt(m['independent']['mean_negative_log_density'])}, fixed {fmt(m['fixed']['mean_negative_log_density'])}, "
             f"adaptive {fmt(m['adaptive']['mean_negative_log_density'])}; lower is better."
@@ -424,7 +424,7 @@ def sensitivity_caption() -> str:
         f"Exploratory single-factor sensitivity on {EXPL_P['n']} shared labels per cell; points are mean paired gains "
         "with ±1.96 paired SE whiskers and lines guide the eye. Left: Study I gain in net deployment utility "
         "per funding decision across audit delay for two assumed audit fees; only the free one-tick cell "
-        f"differs from zero ({fmt(cell['gain'][0])}, SE {fmt(cell['gain'][1])}; paired interaction "
+        f"is nonzero ({fmt(cell['gain'][0])}, SE {fmt(cell['gain'][1])}; paired interaction "
         f"{fmt(EXPL_P['interaction'][0])}, SE {fmt(EXPL_P['interaction'][1])}). Right: Study II gain in net "
         "deployment utility per multisite replication across true negative-report disclosure for policy "
         f"assumptions 0.30 and 0.90; the 0.30 curve falls from {fmt(p30[0]['gain'][0])} "
@@ -885,7 +885,7 @@ def draw_plate2() -> None:
     note = (
         f"Paired differences (nats per claim): fixed − independent {fmt(fixed_minus['mean'])} "
         f"(SE {fmt(fixed_minus['world_se'])}); adaptive − fixed +{fmt(adapt_minus['mean'])} "
-        f"(SE {fmt(adapt_minus['world_se'])}). Grey lines join the same world; diamonds show means."
+        f"(SE {fmt(adapt_minus['world_se'])}). Grey lines join the same world; markers show the policy means."
     )
     ax.text(0.045, 0.245, textwrap.fill(note, 108), color=INK, fontsize=8.6, va="top")
     footer(ax, EDITION["interpretation"][1])
@@ -956,7 +956,8 @@ def draw_plate4() -> None:
         color = TEAL if d < 0 else ORANGE
         ax_plot.barh(i, d, color=color, height=0.62, edgecolor=color)
         ax_plot.text(d + (-0.004 if d < 0 else 0.004), i, signed(d, 3),
-                     ha="right" if d < 0 else "left", va="center", fontsize=7.8, color=INK)
+                     ha="right" if d < 0 else "left", va="center", fontsize=7.8, color=INK,
+                     bbox=dict(facecolor=WHITE, edgecolor="none", pad=0.6))
     mean_diff = PILOT["equal_spend"]["fresh_minus_reanalysis"]["mean_negative_log_density"]
     ax_plot.axvline(0, color=INK, lw=1.0)
     ax_plot.axvline(mean_diff["mean"], color=BLUE, ls="--", lw=1.3)

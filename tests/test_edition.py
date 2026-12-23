@@ -91,7 +91,7 @@ class ManuscriptTests(previous.ManuscriptTests):
             self.assertEqual(color_type, 2)
         body = "\n".join(chapters.values())
         for label in (f"fig:panel{i}" for i in range(1, 8)):
-            self.assertIn(f"[@{label}]", body, label)
+            self.assertIn(f"[-@{label}]", body, label)
         self.assertTrue((PAPER / "figures/cover.png").is_file())
         width, height, color_type = png_header(PAPER / "figures/cover.png")
         self.assertEqual(color_type, 2)

@@ -2,7 +2,7 @@
 
 ## Design at a glance
 
-Table [@tbl:design] summarises the questions, units, arms, information boundaries, outcomes and sample sizes of the linked studies and original controls. All worlds are synthetic and finite. Every policy acts only on its public history as defined in [@def:information-boundary], while the evaluator scores terminal choices against latent outcomes that no policy observes. Uncertainty is expressed as a paired standard error over matched worlds or labels unless a calculation is deterministic. Figure [@fig:design] visualises the two study designs and the original controls.
+Table [-@tbl:design] summarises the questions, units, arms, information boundaries, outcomes and sample sizes of the linked studies and original controls. All worlds are synthetic and finite. Every policy acts only on its public history as defined in [@def:information-boundary], while the evaluator scores terminal choices against latent outcomes that no policy observes. Uncertainty is expressed as a paired standard error over matched worlds or labels unless a calculation is deterministic. Figure [-@fig:design] visualises the two study designs and the original controls.
 
 | Component and question | Unit and primary outcome | Arms and policies | Information boundary | Pairing, uncertainty and sample |
 |:--|:--|:--|:--|:--|
@@ -184,11 +184,11 @@ $$
 V(b)=\min\left\{H(b),\ c+\sum_{y:\,p(y)>0}p(y)H(b_y)\right\}.
 $$ {#eq:m8f4953e2faf6}
 
-The recursion in [@eq:m8f4953e2faf6] compares buying the first reading with skipping it, adding the first fee only on purchase. We integrate over all possible reports and propagate each posterior through the transition before evaluating $V$. A fixed schedule commits to both decisions at the outset. Independent enumeration of hidden paths checks the solution for every fee pair. Both fees scale together from zero through eight times their base values.
+The recursion in [@eq:m8f4953e2faf6] compares buying the final reading with skipping it, adding the final fee only on purchase. The first opportunity is evaluated by integrating over all of its possible reports, propagating each posterior through the transition, adding the first fee only when that reading is purchased and then applying $V$. A fixed schedule commits to both decisions at the outset. Independent enumeration of hidden paths checks the solution for every fee pair. Both fees scale together from zero through eight times their base values.
 
 ## Generative delivery-disruption study
 
-The new process has two binary target effects $\theta_i\in\{-1,+1\}$, two independent symmetric historical cohort shocks $Z_i\in\{-1,+1\}$, and a common overlap fraction $w\in\{0,1/2,1\}$. The prior is uniform on the 48 latent worlds. Each observed historical report has its own conditional Bernoulli draw. A reanalysis shares the same claim's old cohort shock, with strength scaled by $w$. For a report that arrives,
+The delivery-disruption model has two binary target effects $\theta_i\in\{-1,+1\}$, two independent symmetric historical cohort shocks $Z_i\in\{-1,+1\}$, and a common overlap fraction $w\in\{0,1/2,1\}$. The prior is uniform on the 48 latent worlds. Each observed historical report has its own conditional Bernoulli draw. A reanalysis shares the same claim's old cohort shock, with strength scaled by $w$. For a report that arrives,
 
 $$
 \Pr(Y_i=1\mid \theta_i,Z_i,w)
@@ -205,7 +205,7 @@ The fixed rule chooses the best feasible schedule before receiving any prospecti
 A balanced two-point cohort shock leaves the single-report marginal fixed and makes the covariance of the historical and reuse indicators proportional to overlap. In a binary branch with identical options and charges, choosing the better continuation on each branch weakly dominates precommitting to either.
 :::
 
-Lean checks both identities in [@prop:replication-v2-contingent]. The branching inequality concerns expected utility. The finite program implements it recursively on the full observation support, including missing results. Realized sample averages can differ from the expected ordering.
+Lean checks the marginal–covariance identity and the branching inequality in [@prop:replication-v2-contingent] in `formal/Domain.lean` as `symmetric_shock_marginal_and_covariance` and `contingent_choice_dominates_fixed`. The branching inequality concerns expected utility. The finite program implements it recursively on the full observation support, including missing results. Realized sample averages can differ from the expected ordering.
 
 ## Independent simulation protocol
 

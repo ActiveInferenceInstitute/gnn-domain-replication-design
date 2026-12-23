@@ -15,7 +15,7 @@
       "caption": "The policies yield different average predictive losses on the same ten simulated worlds. Means over 10 matched worlds and 3 claims per world in nats per claim; lower is better. Fixed minus independent −0.08631 (SE 0.06006); adaptive minus fixed +0.07487 (SE 0.05757).",
       "label": "fig:panel2",
       "metadata": {
-        "alt_text": "Paired world lines and mean diamonds for predictive log loss in nats per claim across 10 matched worlds and 3 claims: independent 0.8011, fixed 0.7148, adaptive 0.7897; lower is better."
+        "alt_text": "Paired world lines and mean markers for predictive log loss in nats per claim across 10 matched worlds and 3 claims: independent 0.8011, fixed 0.7148, adaptive 0.7897; lower is better."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -75,7 +75,7 @@
     },
     {
       "filename": "sensitivity-forest.png",
-      "caption": "Exploratory single-factor sensitivity on 512 shared labels per cell; points are mean paired gains with ±1.96 paired SE whiskers and lines guide the eye. Left: Study I gain in net deployment utility per funding decision across audit delay for two assumed audit fees; only the free one-tick cell differs from zero (0.002109, SE 0.00702; paired interaction 0.002109, SE 0.00702). Right: Study II gain in net deployment utility per multisite replication across true negative-report disclosure for policy assumptions 0.30 and 0.90; the 0.30 curve falls from 0.4504 (SE 0.02791) to −0.02129 (SE 0.01066) while the 0.90 curve spans 0.1106 to 0.002832; paired interaction 0.3639 (SE 0.02615).",
+      "caption": "Exploratory single-factor sensitivity on 512 shared labels per cell; points are mean paired gains with ±1.96 paired SE whiskers and lines guide the eye. Left: Study I gain in net deployment utility per funding decision across audit delay for two assumed audit fees; only the free one-tick cell is nonzero (0.002109, SE 0.00702; paired interaction 0.002109, SE 0.00702). Right: Study II gain in net deployment utility per multisite replication across true negative-report disclosure for policy assumptions 0.30 and 0.90; the 0.30 curve falls from 0.4504 (SE 0.02791) to −0.02129 (SE 0.01066) while the 0.90 curve spans 0.1106 to 0.002832; paired interaction 0.3639 (SE 0.02615).",
       "label": "fig:sensitivity",
       "metadata": {
         "alt_text": "Two-panel exploratory sensitivity forest with ±1.96 SE whiskers on 512 shared labels per cell. Study I audit grid: delay 3 at fee 0.07: gain 0 (SE 0), delay 2 at fee 0.07: gain 0 (SE 0), delay 1 at fee 0.07: gain 0 (SE 0), delay 3 at fee 0.0: gain 0 (SE 0), delay 2 at fee 0.0: gain 0 (SE 0), delay 1 at fee 0.0: gain 0.002109 (SE 0.00702). Study II registry grid: publish 0.13 assumed 0.3: 0.4504 (SE 0.02791); publish 0.3225 assumed 0.3: 0.2551 (SE 0.0252); publish 0.515 assumed 0.3: 0.09014 (SE 0.02036); publish 0.7075 assumed 0.3: 0.004785 (SE 0.01543); publish 0.9 assumed 0.3: −0.02129 (SE 0.01066); publish 0.13 assumed 0.9: 0.1106 (SE 0.01522); publish 0.3225 assumed 0.9: 0.0792 (SE 0.01313); publish 0.515 assumed 0.9: 0.03428 (SE 0.009019); publish 0.7075 assumed 0.9: 0.007422 (SE 0.007006); publish 0.9 assumed 0.9: 0.002832 (SE 0.003585)."

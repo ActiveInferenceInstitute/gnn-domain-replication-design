@@ -158,6 +158,10 @@ def create() -> None:
         raise ValueError(("Display numbering disagreement", expected, pdf_order, html_order))
     pdf = ROOT / "output/pdf" / (ROOT.name + "_combined.pdf")
     printed = subprocess.check_output(["pdftotext", "-layout", str(pdf), "-"], text=True)
+    if re.search(r"\b(?:tbl|fig)\.\s*\d", printed) or re.search(
+        r"\b(?:tbl|fig)\.\s*(?:&nbsp;|\s)*<a\b", body
+    ):
+        raise ValueError("Prefixed figure or table cross-reference")
     cover = printed.split("\f")[0]
     for field in (author["name"], author["affiliation"], contact, orcid, "DOI: " + status):
         if field not in cover:

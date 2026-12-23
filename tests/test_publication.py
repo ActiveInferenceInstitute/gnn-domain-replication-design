@@ -149,6 +149,9 @@ class PublicationTests(previous.PublicationTests):
         }
         body = "\n".join(chapters.values())
         self.assertNotIn("placeholder", body.lower())
+        self.assertNotRegex(body, r"\[@(?:fig|tbl):")
+        for table in re.findall(r"\{#(tbl:[\w-]+)\}", body):
+            self.assertIn(f"[-@{table}]", body, table)
         for row in rows:
             label = row["label"]
             self.assertTrue(row["caption"].strip(), label)
@@ -156,7 +159,7 @@ class PublicationTests(previous.PublicationTests):
             self.assertTrue(alt.strip(), label)
             self.assertNotIn("placeholder", alt.lower())
             self.assertIn(f"{{#{label} ", body, label)
-            self.assertIn(f"[@{label}]", body, label)
+            self.assertIn(f"[-@{label}]", body, label)
             self.assertTrue((paper / "figures" / row["filename"]).is_file(), label)
             self.assertGreater((paper / "figures" / row["filename"]).stat().st_size, 3000, label)
         cover = json.loads((ROOT / "publication.json").read_text())

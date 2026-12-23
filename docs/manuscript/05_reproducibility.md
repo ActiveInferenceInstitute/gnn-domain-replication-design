@@ -2,13 +2,13 @@
 
 ## Held-out comparison
 
-The preassigned contrast in [@fig:panel7] subtracts the mean for `fixed` from the mean for `adaptive` within matched worlds. The endpoints measure net deployment utility per world. The ordered ledgers retain ties and the scores of the alternative policies. Apparent differences across the opening figures and this comparison may reflect different environments or different outcome definitions.
+The preassigned contrast in Figure [-@fig:panel7] subtracts the mean for `fixed` (shown as Best fixed) from the mean for `adaptive` (shown as Contingent) within matched worlds. The endpoints measure net deployment utility per world. The ordered ledgers retain ties and the scores of the alternative policies. Apparent differences across the opening figures and this comparison may reflect different environments or different outcome definitions.
 
 ![Mean net deployment utility per world across the held-out worlds. Higher values are preferred. The first two rows form the paired comparison. 128 held-out worlds; error bars show ±1.96 SE. Paired adaptive-minus-fixed contrast +0.00293 (SE 0.03221; 44 favorable, 47 ties, 37 adverse); higher is better.](figures/panel-7.png){#fig:panel7 width=94% fig-alt="Dot plot with ±1.96 SE whiskers of mean held-out net deployment utility per world over 128 worlds: fixed 0.3385 (SE 0.05769), adaptive 0.3414 (SE 0.05929), independent 0.3385 (SE 0.05769), replanning 0.3385 (SE 0.06338). Paired adaptive-minus-fixed difference +0.00293 (SE 0.03221)."}
 
 ## Evidence map
 
-Table [@tbl:evidence-map] maps each reported evidence layer to its generator and checks. Each layer is stored separately because the original controls, independent validation, prospective replication and exploratory analyses use different labels or sampling designs and must not be pooled as independent replications.
+Table [-@tbl:evidence-map] maps each reported evidence layer to its generator and checks. Each layer is stored separately because the original controls, independent validation, prospective replication and exploratory analyses use different labels or sampling designs and must not be pooled as independent replications.
 
 | Evidence file | What it records | Generator and checks |
 |:--|:--|:--|
@@ -76,7 +76,7 @@ The build regenerates figures and checks that generated source matches the commi
 
 The versioned GNN reader [@gnnsoftware], ontology export [@ontologyvfive] and finite-law routines [@fepsoftware] are authenticated locally. The round-trip check binds the numerical settings and declared roles in `models/v2.gnn.md` to the experiment. A valid graph can still omit a causal dependency. The Lean module `formal/Domain.lean` states the assumptions of the mathematical results; its proofs cover the stated identities and implications. Simulation accuracy, implementation fidelity and correspondence with observations require separate checks.
 
-The separate comparison of experiments [@blackwell1953] prices a degraded report for logarithmic prediction in nats. Policy rankings under other losses require their own evaluation. The companion guide gives the derivations and the separate proofs. The implementation of each control remains in this repository. A local rendering environment and the separate proof environment are required only for those additional checks.
+Following the comparison-of-experiments framework [@blackwell1953], the separate report-market control prices a degraded report for logarithmic prediction in nats. Policy rankings under other losses require their own evaluation. The companion guide gives the derivations and the separate proofs. The implementation of each control remains in this repository. A local rendering environment and the separate proof environment are required only for those additional checks.
 
 ## Replaying the paired studies
 
