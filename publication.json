@@ -1,10 +1,10 @@
 {
-  "alt": "Graphical abstract for Replication design under cohort overlap and selective disclosure. Two linked synthetic studies use 512 fresh paired worlds per setting. Study I (priced and delayed overlap audit) shows prospective stress paired gain 0 utility units per funding decision (SE 0; 512 of 512 ties) when the audit delay exhausts the deadline, and mechanism gain −0.005254 (SE 0.01396). Study II (registry-aware multisite replication) shows prospective stress paired gain 0.4504 utility units per multisite replication (SE 0.02791; 219 wins, 268 ties, 25 losses), reversing to −0.02129 (SE 0.01066) when negative-report disclosure is restored. Schematic cards and a scope footer note finite synthetic simulators, ±1.96 paired SE intervals and no field validation.",
+  "alt": "Graphical abstract for Replication design under cohort overlap and selective disclosure. Two linked synthetic studies use 512 fresh paired worlds per setting. Study I (priced and delayed overlap audit) shows prospective stress paired gain 0 utility units per funding decision (SE 0; 512 of 512 ties) when the audit delay exhausts the deadline, and mechanism gain \u22120.005254 (SE 0.01396). Study II (registry-aware multisite replication) shows prospective stress paired gain 0.4504 utility units per multisite replication (SE 0.02791; 219 wins, 268 ties, 25 losses), reversing to \u22120.02129 (SE 0.01066) when negative-report disclosure is restored. Schematic cards and a scope footer note finite synthetic simulators, \u00b11.96 paired SE intervals and no field validation.",
   "category": "Research design",
   "components": {
     "exploratory/sensitivity.py": "1e7726c59541be79ebec419bbbd59df39bccbdf819036d1bc55d5644037a3348",
     "exploratory/test_sensitivity.py": "3bdbfcad968819391d7af17ad84b6ae1a2a440446fa65263ec2ab86f2d77cbad",
-    "scripts/illustrate.py": "b29aff2559c06fd645e825d4ce129f562f6a60cfc62b56ae6aafd584a0c15a5d",
+    "scripts/illustrate.py": "de61879bb366ebfc2adbab8a2580966302729c84caccb5e0a14f65a7508cf666",
     "scripts/offline.py": "714af1b95a0dfdd11a38c3e8152ea0f8bea6ae3253c16f67177df90ea6bdad20",
     "tests/test_publication.py": "4d65faed572cea650cda88b234a38b0615afab084b7838bf4fa27c4c86dce754"
   },

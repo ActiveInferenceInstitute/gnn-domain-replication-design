@@ -173,7 +173,8 @@ def plate_caption(index: int) -> str:
         n_worlds = len(PILOT["pilot"]["seeds"])
         n_claims = len(PILOT["design"]["claims"])
         detail = (
-            f" Each dot is one of {n_worlds} matched worlds and marginal coverage averages over "
+            f" Each dot is one of {n_worlds} matched worlds, repeated values are stacked and labelled n=count, "
+            f"and marginal coverage averages over "
             f"{n_claims} claims ({n_worlds * n_claims} claim-world intervals); nominal 0.90 is dashed. "
             f"Means: independent {fmt(m['independent']['coverage90'], 3)}, "
             f"fixed {fmt(m['fixed']['coverage90'], 3)}, adaptive {fmt(m['adaptive']['coverage90'], 3)}."
@@ -219,6 +220,7 @@ def plate_alt(index: int) -> str:
             f"Dot strip of marginal 90% interval coverage for {len(PILOT['pilot']['seeds'])} worlds and "
             f"{len(PILOT['design']['claims'])} claims per world: independent {fmt(m['independent']['coverage90'], 3)}, "
             f"fixed {fmt(m['fixed']['coverage90'], 3)}, adaptive {fmt(m['adaptive']['coverage90'], 3)}; "
+            f"coincident values are stacked vertically with n=count labels; "
             f"dashed line marks nominal 0.90 coverage."
         )
     if index == 4:
@@ -603,16 +605,17 @@ def draw_cover() -> None:
             color=color, ecolor=color, capsize=3.5, lw=1.6, ms=6, zorder=3,
         )
         txt = f"{signed(mean)} (SE {fmt(se)})" if i == 0 else f"{num0(mean)} (SE {fmt(se, 3)})"
-        ax_mini.text(mean + (0.004 if mean >= 0 else -0.004), i, txt,
-                     ha="left" if mean >= 0 else "right", va="center", fontsize=7.4, color=color,
+        label_x = mean + max(0.004, 1.96 * abs(se) + 0.003)
+        ax_mini.text(label_x, i, txt,
+                     ha="left", va="center", fontsize=7.4, color=color,
                      bbox=dict(facecolor=WHITE, edgecolor="none", pad=0.4, alpha=0.9))
     ax_mini.axvline(0, color=MUTED, lw=1)
     ax_mini.set_xlim(-0.042, 0.060)
     ax_mini.set_ylim(2.55, -0.55)
     ax_mini.set_yticks(range(3), rows, fontsize=8.2)
     ax_mini.tick_params(axis="x", labelsize=7.4, pad=2, length=0)
-    ax_mini.set_xlabel("paired gain, utility units (SE)", fontsize=7.6, labelpad=2)
-    ax_mini.set_title(f"Prospective paired gain ({p['stress']['n']} labels, ±1.96 SE)", fontsize=8.2, loc="left", color=INK, pad=4)
+    ax_mini.set_xlabel("paired gain (utility units)", fontsize=7.6, labelpad=2)
+    ax_mini.set_title(f"Prospective paired gain ({p['stress']['n']} labels) · whiskers: ±1.96 paired SE", fontsize=8.2, loc="left", color=INK, pad=4)
     for spine in ax_mini.spines.values():
         spine.set_visible(False)
     ax_mini.grid(axis="x", color="#e4ebef", lw=0.7)
@@ -669,15 +672,16 @@ def draw_cover() -> None:
             txt = f"{fmt(mean)} (SE {fmt(se)})"
         else:
             txt = f"{num0(mean)} (SE {fmt(se, 3)})"
-        ax_mini2.text(mean + 0.025, i, txt, ha="left", va="center", fontsize=7.2, color=color,
+        label_x = mean + max(0.025, 1.96 * abs(se) + 0.018)
+        ax_mini2.text(label_x, i, txt, ha="left", va="center", fontsize=7.2, color=color,
                       bbox=dict(facecolor=WHITE, edgecolor="none", pad=0.4, alpha=0.9))
     ax_mini2.axvline(0, color=MUTED, lw=1)
     ax_mini2.set_xlim(-0.10, 0.78)
     ax_mini2.set_ylim(2.55, -0.55)
     ax_mini2.set_yticks(range(3), rows2, fontsize=8.2)
     ax_mini2.tick_params(axis="x", labelsize=7.4, pad=2, length=0)
-    ax_mini2.set_xlabel("paired gain, utility units (SE)", fontsize=7.6, labelpad=2)
-    ax_mini2.set_title(f"Prospective paired gain ({s['stress']['n']} labels, ±1.96 SE)", fontsize=8.2, loc="left", color=INK, pad=4)
+    ax_mini2.set_xlabel("paired gain (utility units)", fontsize=7.6, labelpad=2)
+    ax_mini2.set_title(f"Prospective paired gain ({s['stress']['n']} labels) · whiskers: ±1.96 paired SE", fontsize=8.2, loc="left", color=INK, pad=4)
     for spine in ax_mini2.spines.values():
         spine.set_visible(False)
     ax_mini2.grid(axis="x", color="#e4ebef", lw=0.7)
@@ -913,9 +917,17 @@ def draw_plate3() -> None:
     ax_plot.text(0.90, -0.82, "nominal 0.90", color=ORANGE, fontsize=8.2, ha="center", va="bottom")
     for row, (key, color, marker) in enumerate(zip(policies, colors, markers)):
         vals = [w["coverage90"] for w in worlds[key]]
-        for j, v in enumerate(vals):
-            offset = ((j * 37) % 11 - 5) / 26.0
-            ax_plot.scatter([v], [row + offset], s=34, marker=marker, color=color, alpha=0.75, edgecolors="none", zorder=3)
+        counts: dict[float, int] = {}
+        for v in vals:
+            counts[round(float(v), 6)] = counts.get(round(float(v), 6), 0) + 1
+        for v in sorted(counts):
+            count = counts[v]
+            for k in range(count):
+                offset = (k - (count - 1) / 2) * 0.125
+                ax_plot.scatter([v], [row + offset], s=34, marker=marker, color=color, alpha=0.8, edgecolors="none", zorder=3)
+            if count > 1:
+                bottom = row + (count - 1) / 2 * 0.125
+                ax_plot.text(v, bottom + 0.075, f"n={count}", ha="center", va="top", fontsize=7.4, color=color, fontweight="bold")
         mean = PILOT["pilot"]["means"][key]["coverage90"]
         ax_plot.plot([mean, mean], [row - 0.28, row + 0.28], color=INK, lw=1.6, zorder=4)
         ax_plot.scatter([mean], [row], s=120, marker="D", color=WHITE, edgecolor=INK, linewidth=1.4, zorder=5)
