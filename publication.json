@@ -8,13 +8,21 @@
     "scripts/offline.py": "714af1b95a0dfdd11a38c3e8152ea0f8bea6ae3253c16f67177df90ea6bdad20",
     "tests/test_publication.py": "4d65faed572cea650cda88b234a38b0615afab084b7838bf4fa27c4c86dce754"
   },
-  "doi": "10.5281/zenodo.25247847",
+  "concept_doi": "10.5281/zenodo.25247846",
+  "conceptrecid": "25247846",
+  "doi": "10.5281/zenodo.25581625",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/releases/tag/v2026.12.23",
   "heading": "When does additional evidence pay?",
   "previous": "ded6b76957b064b9ae9ad01b2f671fef8a918e39",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23",
   "studies": [
     "Overlap audit",
     "Missing site reports"
   ],
   "title": "Replication design under cohort overlap and selective disclosure",
-  "version": "2026.12.16"
+  "version": "2026.12.23",
+  "zenodo_record_id": "25581625",
+  "zenodo_record_url": "https://zenodo.org/records/25581625"
 }
