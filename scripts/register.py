@@ -14,7 +14,7 @@ p = json.loads(pilot.read_text())
 import sys
 sys.path.insert(0, str(BASE / "vendor"))
 from gnn_research.registration import register, comparisons
-record = register(BASE, ['evidence/pilot.json', 'evidence/robustness.json', 'evidence/model-study.json', 'evidence/generative.json', 'evidence/extension.json', 'evidence/integration.json', 'evidence/domain-check.json', 'evidence/report-market.json', 'evidence/acquisition.json', 'evidence/fixture-status.json', 'fixtures/small.json', 'models/acquisition-reader.json', 'tests/expected.json', 'models/record.json', 'cases.json', 'later.json', 'registry.json', 'domain.json', 'registry-v2.json'])
+record = register(BASE, ['evidence/pilot.json', 'evidence/robustness.json', 'evidence/model-study.json', 'evidence/generative.json', 'evidence/extension.json', 'evidence/integration.json', 'evidence/domain-check.json', 'evidence/report-market.json', 'evidence/acquisition.json', 'evidence/fixture-status.json', 'evidence/validation-second.json', 'settings/primary.json', 'fixtures/small.json', 'models/acquisition-reader.json', 'tests/expected.json', 'models/record.json', 'cases.json', 'later.json', 'registry.json', 'domain.json', 'registry-v2.json'])
 record["paired_studies"] = comparisons(BASE)
 if record["paired_studies"]:
     record["interval_multiplier"] = 1.96
@@ -44,6 +44,25 @@ record["validation"] = {
 }
 
 
+
+# Derived design descriptors used by the upgraded manuscript (no separate orphaned data file).
+from math import comb
+settings_primary = json.loads((BASE / "settings/primary.json").read_bytes())
+validation_second = json.loads((BASE / "evidence/validation-second.json").read_bytes())
+count_vectors = comb(7 + 3 - 1, 3 - 1)
+record["validation_design"] = {
+    "overlap_prevalence": {
+        "development": 0.5,
+        "mechanism": settings_primary["mechanism"].get("overlap_prevalence", 0.5),
+        "stress": settings_primary["stress"].get("overlap_prevalence", 0.5),
+    },
+    "count_vectors": count_vectors,
+    "pairs_of_vectors": count_vectors * count_vectors,
+    "decisive_stress_worlds": sum(
+        abs(row["gain"]) > 1e-12
+        for row in validation_second["phases"]["stress"]["rows"]
+    ),
+}
 # Derived comparisons have their own quantity names and trace back to the extension rows.
 extension = json.loads((BASE / "evidence/extension.json").read_bytes())
 details = record["extension_summary"] = {}
