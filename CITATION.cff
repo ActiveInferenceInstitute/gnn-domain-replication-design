@@ -8,6 +8,10 @@ license: Apache-2.0
 version: 2026.12.23
 abstract: A registry can expose overlap between samples and show which sites have yet to report. We tested the value of purchasing an overlap audit and of using an absent report as evidence in two synthetic funding problems. Each preregistered comparison used 512 fresh paired worlds. Under stress, every funding comparison tied even when the audit arrived sooner. Accounting for selective disclosure gained 0.4504 utility units per multisite replication (paired standard error 0.02791) when negative results were scarce. When negative results became easier to observe, the same model retained its earlier assumptions and the estimated advantage changed sign. Faster delivery cannot help a policy that still makes the same choice. Using silence as evidence requires a reporting model that remains calibrated when disclosure practices change.
 repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design
+identifiers:
+- type: url
+  value: https://www.alphaxiv.org/abs/2612.replication-cohort-overlap-disclosure
+  description: alphaXiv AI Track discussion page
 date-released: '2026-12-23'
 preferred-citation:
   type: unpublished
