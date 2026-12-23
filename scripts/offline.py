@@ -184,12 +184,20 @@ def create() -> None:
     a = Audit()
     a.feed(body)
     missing = a.links - a.labels - {""}
+    expected_figures = 12 if (ROOT / "domain.json").is_file() else 8
     if (
         missing
-        or a.figures != (9 if (ROOT / "domain.json").is_file() else 8)
+        or a.figures != expected_figures
         or re.search(r'@import|url\(\s*["\x27]?https?://', body)
     ):
         raise ValueError((missing, a.figures))
+    pages = int(
+        re.search(
+            r"^Pages:\s+(\d+)",
+            subprocess.check_output(["pdfinfo", str(pdf)], text=True),
+            re.M,
+        ).group(1)
+    )
     path = ROOT / "output/offline.html"
     path.write_text(body)
     data = {
@@ -204,6 +212,7 @@ def create() -> None:
         "integration_sha256": digest(ROOT / "evidence/integration.json"),
         "offline_sha256": digest(path),
         "figures": a.figures,
+        "pages": pages,
         "mathml": a.maths,
         "numbered_equations": dict(expected),
         "contact": contact,

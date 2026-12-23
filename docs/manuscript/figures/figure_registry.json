@@ -3,73 +3,100 @@
   "figures": [
     {
       "filename": "panel-1.png",
-      "caption": "With known overlap, each new-cohort option reduces alpha's target-effect variance more than reanalysis.",
+      "caption": "With known overlap, each new-cohort option reduces alpha's target-effect variance more than reanalysis. Posterior variance of alpha's target effect in squared effect units; lower is better. History-only baseline 0.3675, reanalysis 0.3581, fresh sample 0.2927, target assessment 0.1684; 3 claims, 2 labs, 3 cohorts, budget 6.",
       "label": "fig:panel1",
       "metadata": {
-        "alt_text": "effect squared. History only 0.36752, Reanalysis 0.35809, Fresh sample 0.29273, Target assessment 0.1684."
+        "alt_text": "Horizontal lollipop chart of alpha target-effect variance in squared effect units: history only 0.3675 (dashed baseline), reanalysis 0.3581, fresh sample 0.2927, target assessment 0.1684. Fixture design: 3 claims, 2 labs, 3 cohorts, budget 6; lower is better."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-2.png",
-      "caption": "The policies yield different average predictive losses on the same ten simulated worlds.",
+      "caption": "The policies yield different average predictive losses on the same ten simulated worlds. Means over 10 matched worlds and 3 claims per world in nats per claim; lower is better. Fixed minus independent −0.08631 (SE 0.06006); adaptive minus fixed +0.07487 (SE 0.05757).",
       "label": "fig:panel2",
       "metadata": {
-        "alt_text": "nats per claim. Independent 0.80113, Aware fixed 0.71482, Aware adaptive 0.78969."
+        "alt_text": "Paired world lines and mean diamonds for predictive log loss in nats per claim across 10 matched worlds and 3 claims: independent 0.8011, fixed 0.7148, adaptive 0.7897; lower is better."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-3.png",
-      "caption": "Marginal interval coverage averages over three claims within each of ten simulated worlds.",
+      "caption": "Marginal interval coverage averages over three claims within each of ten simulated worlds. Each dot is one of 10 matched worlds and marginal coverage averages over 3 claims (30 claim-world intervals); nominal 0.90 is dashed. Means: independent 0.833, fixed 0.867, adaptive 0.867.",
       "label": "fig:panel3",
       "metadata": {
-        "alt_text": "fraction of claims. Independent 0.83333, Aware fixed 0.86667, Aware adaptive 0.86667."
+        "alt_text": "Dot strip of marginal 90% interval coverage for 10 worlds and 3 claims per world: independent 0.833, fixed 0.867, adaptive 0.867; dashed line marks nominal 0.90 coverage."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-4.png",
-      "caption": "Three reanalyses and one fresh alpha sample each cost three budget units, and both use covariance-aware inference.",
+      "caption": "Three reanalyses and one fresh alpha sample each cost three budget units, and both use covariance-aware inference. Means: three reanalyses 0.9865 and one fresh alpha sample 0.9125 nats per claim; paired fresh-minus-reanalysis difference −0.074 (SE 0.06898); fresh wins 5 of 10 matched worlds. Both spend 3 units; lower is better.",
       "label": "fig:panel4",
       "metadata": {
-        "alt_text": "nats per claim. Three reanalyses 0.98648, One fresh sample 0.91248."
+        "alt_text": "Diverging bars of paired fresh-minus-reanalysis log-loss differences across 10 matched worlds: mean difference −0.074 nats per claim (SE 0.06898), design means 0.9865 for three reanalyses and 0.9125 for one fresh sample at 3 budget units each."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-5.png",
-      "caption": "Fewer necessary deletions indicate a ranking that depends more on particular paired fixture worlds.",
+      "caption": "Fewer necessary deletions indicate a ranking that depends more on particular paired fixture worlds. Minimum omissions across 10 paired worlds: fixed versus pooled 3, fixed versus adaptive 2, fresh versus reanalysis 3.",
       "label": "fig:panel5",
       "metadata": {
-        "alt_text": "minimum omitted paired worlds. Fixed vs pooled 3, Fixed vs adaptive 2, Fresh vs reanal. 3."
+        "alt_text": "Horizontal dot plot of minimum paired-world omissions needed to erase each log-loss lead over 10 matched worlds: fixed minus independent 3 (leave-one-out range −0.1126 to −0.04107 nats per claim), adaptive minus fixed 2 (range 0.03277 to 0.08738), fresh minus reanalysis 3 (range −0.1048 to −0.04053)."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-6.png",
-      "caption": "Mean reference allocation regret from ignoring cohort dependence, by budget ceiling, across 48 matched histories.",
+      "caption": "Mean reference allocation regret from ignoring cohort dependence, by budget ceiling, across 48 matched histories. Over 48 matched histories (seeds 32–79); error bars show ±1.96 SE. Zero-sharing regret peaks at ceiling 3 (0.008533, SE 0.002329); the largest reference increment is at ceiling 4 (0.05862, SE 0.00179).",
       "label": "fig:panel6",
       "metadata": {
-        "alt_text": "effect units summed across claims. 0 0, 1 0.0021242, 2 0.001631, 3 0.0085327, 4 0.0062173, 5 0.0052233, 6 0.0067718."
+        "alt_text": "Two-panel budget chart over 48 matched histories: top bars show mean reference value increment by ceiling with ±1.96 SE error bars; bottom lines show allocation regret in effect units summed across claims. Zero sharing: ceiling 0: regret 0 (SE 0), ceiling 1: regret 0.002124 (SE 0.0007686), ceiling 2: regret 0.001631 (SE 0.0005331), ceiling 3: regret 0.008533 (SE 0.002329), ceiling 4: regret 0.006217 (SE 0.002105), ceiling 5: regret 0.005223 (SE 0.001611), ceiling 6: regret 0.006772 (SE 0.001856). Half sharing: ceiling 0: regret 0 (SE 0), ceiling 1: regret 0.001249 (SE 0.0006424), ceiling 2: regret 0.0004637 (SE 0.0002606), ceiling 3: regret 0.002502 (SE 0.001128), ceiling 4: regret 0.002829 (SE 0.001102), ceiling 5: regret 0.001456 (SE 0.0007643), ceiling 6: regret 0.001426 (SE 0.0008086)."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-7.png",
-      "caption": "Mean net deployment utility per world across the held-out worlds. Higher values are preferred. The first two rows form the paired comparison.",
+      "caption": "Mean net deployment utility per world across the held-out worlds. Higher values are preferred. The first two rows form the paired comparison. 128 held-out worlds; error bars show ±1.96 SE. Paired adaptive-minus-fixed contrast +0.00293 (SE 0.03221; 44 favorable, 47 ties, 37 adverse); higher is better.",
       "label": "fig:panel7",
       "metadata": {
-        "alt_text": "net deployment utility per world. fixed 0.33848, adaptive 0.34141, independent 0.33848, replan 0.33848."
+        "alt_text": "Dot plot with ±1.96 SE whiskers of mean held-out net deployment utility per world over 128 worlds: fixed 0.3385 (SE 0.05769), adaptive 0.3414 (SE 0.05929), independent 0.3385 (SE 0.05769), replanning 0.3385 (SE 0.06338). Paired adaptive-minus-fixed difference +0.00293 (SE 0.03221)."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "design-schematic.png",
+      "caption": "Schematic and parameter summary of the two linked paired studies and original controls. Study I (fixed_source versus priced_audit, net deployment utility per funding decision) uses audit delay 1 and fee 0.005 in development, deadline 3, and 64 development, 128 mechanism, 128 stress, plus 512 validation and 512 prospective labels. Study II (available_site_only versus registry_likelihood, net deployment utility per multisite replication) uses 14 registered sites with positive disclosure 0.9 and negative disclosure 0.3 in development, plus equal-rate mechanism and selective stress settings on the same sample sizes (64/128/128 development/mechanism/stress; 512 validation; 512 prospective). Original controls use 10 pilot worlds, 48 frontier histories and 64/128 generative worlds; all components are finite synthetic simulators.",
+      "label": "fig:design",
+      "metadata": {
+        "alt_text": "Protocol schematic with two study columns and a bottom control strip. Study I: fixed source versus priced audit, deadline 3, audit development delay 1, audit fee 0.005, overlap prevalence 0.5, threshold 0.4; units net deployment utility per funding decision. Study II: available site only versus registry likelihood, 14 sites, positive disclosure 0.9, negative disclosure 0.3, threshold 0.15; units net deployment utility per multisite replication. Sample sizes 64 development, 128 mechanism, 128 stress, 512 validation, 512 prospective labels per study; bottom strip lists 10 pilot worlds, 48 frontier histories, variance-floor counts [1, 2, 4, 8, 16] and 10 sensing schedules."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "sensitivity-forest.png",
+      "caption": "Exploratory single-factor sensitivity on 512 shared labels per cell; points are mean paired gains with ±1.96 paired SE whiskers and lines guide the eye. Left: Study I gain in net deployment utility per funding decision across audit delay for two assumed audit fees; only the free one-tick cell differs from zero (0.002109, SE 0.00702; paired interaction 0.002109, SE 0.00702). Right: Study II gain in net deployment utility per multisite replication across true negative-report disclosure for policy assumptions 0.30 and 0.90; the 0.30 curve falls from 0.4504 (SE 0.02791) to −0.02129 (SE 0.01066) while the 0.90 curve spans 0.1106 to 0.002832; paired interaction 0.3639 (SE 0.02615).",
+      "label": "fig:sensitivity",
+      "metadata": {
+        "alt_text": "Two-panel exploratory sensitivity forest with ±1.96 SE whiskers on 512 shared labels per cell. Study I audit grid: delay 3 at fee 0.07: gain 0 (SE 0), delay 2 at fee 0.07: gain 0 (SE 0), delay 1 at fee 0.07: gain 0 (SE 0), delay 3 at fee 0.0: gain 0 (SE 0), delay 2 at fee 0.0: gain 0 (SE 0), delay 1 at fee 0.0: gain 0.002109 (SE 0.00702). Study II registry grid: publish 0.13 assumed 0.3: 0.4504 (SE 0.02791); publish 0.3225 assumed 0.3: 0.2551 (SE 0.0252); publish 0.515 assumed 0.3: 0.09014 (SE 0.02036); publish 0.7075 assumed 0.3: 0.004785 (SE 0.01543); publish 0.9 assumed 0.3: −0.02129 (SE 0.01066); publish 0.13 assumed 0.9: 0.1106 (SE 0.01522); publish 0.3225 assumed 0.9: 0.0792 (SE 0.01313); publish 0.515 assumed 0.9: 0.03428 (SE 0.009019); publish 0.7075 assumed 0.9: 0.007422 (SE 0.007006); publish 0.9 assumed 0.9: 0.002832 (SE 0.003585)."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "evidence-layers.png",
+      "caption": "Alignment of paired policy gains across the original, independent-validation and prospective evidence layers for both studies. Points are mean paired gains with ±1.96 paired SE whiskers; panels use separate scales in each study's own utility unit and positive values favor the proposed policy. Study I prospective mechanism −0.005254 (SE 0.01396) and stress 0 (SE 0, 512 ties); Study II prospective stress 0.4504 (SE 0.02791) and restored −0.02129 (SE 0.01066). Each layer uses separate labels; they are not pooled replications of one population.",
+      "label": "fig:evidence",
+      "metadata": {
+        "alt_text": "Two stacked forest plots aligning original, validation and prospective paired gains with ±1.96 SE whiskers. Study I: original mechanism +0.01789 (SE 0.02156), original stress 0, validation mechanism +0.01664 (SE 0.01063), validation stress 0, prospective mechanism −0.005254 (SE 0.01396), prospective stress 0 with 512 ties, prospective restored 0. Study II: original stress 0.4859 (SE 0.05812), validation stress 0.349 (SE 0.02795), prospective stress 0.4504 (SE 0.02791), prospective restored −0.02129 (SE 0.01066)."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "paired.png",
-      "caption": "Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use separate scales.",
+      "caption": "Mean paired differences between proposed and comparator policies under mechanism and stress settings; positive values favor the proposed rule and panels use separate scales. Whiskers extend 1.96 paired standard errors. Squares are original paired worlds (development mechanism n=128, stress n=128 per study) and circles are independent validation labels (n=512 per setting). Study I mechanism +0.01789 (SE 0.02156) original versus +0.01664 (SE 0.01063) validation; Study II stress +0.4859 (SE 0.05812) original versus +0.349 (SE 0.02795) validation.",
       "label": "fig:paired",
       "metadata": {
-        "alt_text": "Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."
+        "alt_text": "Two-panel forest plot of paired policy differences with ±1.96 SE whiskers. Squares show original 128-world pairs and circles show 512-label independent validation pairs. Study I mechanism: +0.01789 (SE 0.02156) original and +0.01664 (SE 0.01063) validation; Study I stress: 0 original and 0 validation. Study II mechanism: 0 original and 0 validation; Study II stress: +0.4859 (SE 0.05812) original and +0.349 (SE 0.02795) validation."
       },
       "generated_by": "scripts/illustrate.py"
     }

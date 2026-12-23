@@ -1,3 +1,3 @@
 # Predictive loss at equal spend
 
-![Three reanalyses and one fresh alpha sample each cost three budget units, and both use covariance-aware inference.](figures/panel-4.png){#fig:panel4 width=100% fig-alt="nats per claim. Three reanalyses 0.98648, One fresh sample 0.91248."}
+![Three reanalyses and one fresh alpha sample each cost three budget units, and both use covariance-aware inference. Means: three reanalyses 0.9865 and one fresh alpha sample 0.9125 nats per claim; paired fresh-minus-reanalysis difference −0.074 (SE 0.06898); fresh wins 5 of 10 matched worlds. Both spend 3 units; lower is better.](figures/panel-4.png){#fig:panel4 width=100% fig-alt="Diverging bars of paired fresh-minus-reanalysis log-loss differences across 10 matched worlds: mean difference −0.074 nats per claim (SE 0.06898), design means 0.9865 for three reanalyses and 0.9125 for one fresh sample at 3 budget units each."}

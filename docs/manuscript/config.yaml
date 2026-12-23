@@ -2,7 +2,7 @@ paper:
   title: Replication design under cohort overlap and selective disclosure
   cover:
     image: docs/manuscript/figures/cover.png
-    alt: Paired mean gains with standard errors for Overlap audit and Missing site reports under two alternative settings.
+    alt: Graphical abstract for Replication design under cohort overlap and selective disclosure. Two linked synthetic studies use 512 fresh paired worlds per setting. Study I (priced and delayed overlap audit) shows prospective stress paired gain 0 utility units per funding decision (SE 0; 512 of 512 ties) when the audit delay exhausts the deadline, and mechanism gain −0.005254 (SE 0.01396). Study II (registry-aware multisite replication) shows prospective stress paired gain 0.4504 utility units per multisite replication (SE 0.02791; 219 wins, 268 ties, 25 losses), reversing to −0.02129 (SE 0.01066) when negative-report disclosure is restored. Schematic cards and a scope footer note finite synthetic simulators, ±1.96 paired SE intervals and no field validation.
   frontmatter:
   - 00a_plate.md
   - 00b_plate.md

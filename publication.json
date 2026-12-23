@@ -1,12 +1,12 @@
 {
-  "alt": "Paired mean gains with standard errors for Overlap audit and Missing site reports under two alternative settings.",
+  "alt": "Graphical abstract for Replication design under cohort overlap and selective disclosure. Two linked synthetic studies use 512 fresh paired worlds per setting. Study I (priced and delayed overlap audit) shows prospective stress paired gain 0 utility units per funding decision (SE 0; 512 of 512 ties) when the audit delay exhausts the deadline, and mechanism gain −0.005254 (SE 0.01396). Study II (registry-aware multisite replication) shows prospective stress paired gain 0.4504 utility units per multisite replication (SE 0.02791; 219 wins, 268 ties, 25 losses), reversing to −0.02129 (SE 0.01066) when negative-report disclosure is restored. Schematic cards and a scope footer note finite synthetic simulators, ±1.96 paired SE intervals and no field validation.",
   "category": "Research design",
   "components": {
     "exploratory/sensitivity.py": "1e7726c59541be79ebec419bbbd59df39bccbdf819036d1bc55d5644037a3348",
     "exploratory/test_sensitivity.py": "3bdbfcad968819391d7af17ad84b6ae1a2a440446fa65263ec2ab86f2d77cbad",
-    "scripts/illustrate.py": "5e0870992f2683ffad1f44aaf855f01c13ca0c44560d1516e8a57778a6259509",
-    "scripts/offline.py": "278d516dc6b46190856a93620522cc5e9111ce4a88f76f62224bb475ebad80ba",
-    "tests/test_publication.py": "dabb28a90cedaa53caf037f2c54b4944ecc5c9f6cde9bf586f43cfc4f5126a32"
+    "scripts/illustrate.py": "0ced66cc32d7dcb924a15d30ca389cfacf40471321c895f8bfdabdbc71913019",
+    "scripts/offline.py": "9f23bb52a4c1f6481110ae377fb7161dbe9daa3c499ca5d9cf760a1c801ef795",
+    "tests/test_publication.py": "db6e5843a530133749a386243566b3c038c7ab2b81c4866dacbc906a58b87784"
   },
   "doi": "10.5281/zenodo.25247847",
   "heading": "When does additional evidence pay?",
