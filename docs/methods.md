@@ -24,11 +24,11 @@ With a deployment threshold of 0.2, current expected terminal utility per claim 
 A covariance-aware fixed policy and an independent pooling policy both choose complete subsets at the initial view. A covariance-aware adaptive policy updates the open-loop choice after each revealed study. This is a receding-horizon computation, with no integration over later allocation branches. Target forecasting and deployment decisions are scored at termination using marginal Gaussian log loss, 90% interval coverage, and regret against the evaluator's fully informed deployment decision. The regret is measured in standardized effect units. The pilot compares matched worlds and holds the fixed-spend experiment's inference method constant. Study-choice effects outside simulation need additional evidence.
 
 ```sh
-PYTHON=python3.13 sh run.sh
-PYTHON=python3.12 sh run.sh
-python3.13 experiment.py --config fixtures/small.json --seed 17 --output output/run-17.json
-python3.13 tests/independent_scorer.py fixtures/small.json output/run-17.json output/run-17.evaluator.json
-python3.13 scripts/paper_data.py
+PYTHON=python3.14 sh run.sh
+PYTHON=python3.15 sh run.sh
+python3.15 experiment.py --config fixtures/small.json --seed 17 --output output/run-17.json
+python3.15 tests/independent_scorer.py fixtures/small.json output/run-17.json output/run-17.evaluator.json
+python3.15 scripts/paper_data.py
 ```
 
 The public configuration digest hashes raw fixture bytes, and the model digest hashes the source notation. The public execution metadata identifies the checked-out Git revision and whether the tree was dirty. Removing execution metadata from the public trace gives the stable decision and forecast bytes. The evaluator score is stable independently of the public-byte digest used to pair the files. Treat the evaluator trace and the generator seed as private during decisions that depend on confidential outcomes. The regression tests use a hand-calculated two-report case with shared covariance. The independent scorer rejects duplicate JSON members and nonfinite numbers. It enumerates feasible subsets from the recorded public observations using its own pairwise covariance calculation, checks the recorded plan, gain, and action for each event, and recomputes terminal forecasts and evaluator scores. Only the score calculation uses evaluator target effects. The executable binding checks every GNN factor against its specific code symbol or prior key.
@@ -41,7 +41,7 @@ For the source check, set `GNN` to the standalone Generalized Notation Notation 
 
 The generic control attaches a copying probability to a favorable binary report. The replication model uses Gaussian cohort errors, which can partially correlate different numerical estimates. The parameter `weight` in [overlap.py](../src/gnn_replication/overlap.py) scales the common cohort variance and reallocates the remainder to independent study residuals. It neither copies a reported number nor estimates participant overlap. Apply the transformation once to the original configuration and original history. Repeated applications would multiply the assumed shared fractions.
 
-Run `python3.13 scripts/model_study.py`. For each fixed history the study compares complete feasible first plans. A weight of zero gives the diagonal planning model. A weight of one recovers the reference covariance. All selected plans are rescored in reference effect units with the original covariance and a common terminal decision rule. Compare choices using the saved action IDs, and compare values using `loss`. Subtracting `planner_gain` values across weights mixes different predictive distributions. The ten histories come from the pilot. No prospective outcomes enter plan selection.
+Run `python3.15 scripts/model_study.py`. For each fixed history the study compares complete feasible first plans. A weight of zero gives the diagonal planning model. A weight of one recovers the reference covariance. All selected plans are rescored in reference effect units with the original covariance and a common terminal decision rule. Compare choices using the saved action IDs, and compare values using `loss`. Subtracting `planner_gain` values across weights mixes different predictive distributions. The ten histories come from the pilot. No prospective outcomes enter plan selection.
 
 ## Optional sensing and the domain experiment
 
