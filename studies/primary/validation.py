@@ -40,27 +40,15 @@ def _cost(d, p):
     return d["audited"]*p["audit_price"] + p.get(d["source"]+"_price", 0)
 
 
-def _resolve(world, decision):
-    audited = decision["audited"]
-    key = str(bool(world["overlap"])) if audited else "unconditional"
-    branch = decision["choices"][key]
-    source = branch["source"]
-    report = "None" if source == "stop" else str(bool(world[source]))
-    outcome = branch["outcomes"][report]
-    return dict(source=source, audited=audited, fee=branch["fee"],
-                probability=outcome["probability"], deploy=outcome["deploy"])
-
-
 def score(world, decision, p):
-    d = _resolve(world, decision)
-    cost = _cost(d, p)
-    if abs(cost-d["fee"]) > 1e-12:
+    cost = _cost(decision, p)
+    if abs(cost-decision["fee"]) > 1e-12:
         raise ArithmeticError("fee mismatch")
-    prob = d["probability"]
+    prob = decision["probability"]
     if world["effect"] > 0:
         prob = 1-prob
-    return dict(score=d["deploy"]*(world["effect"]-p["deployment_threshold"])-cost,
-                recovery=prob*prob, audited=int(d["audited"]), fees=cost)
+    return dict(score=decision["deploy"]*(world["effect"]-p["deployment_threshold"])-cost,
+                recovery=prob*prob, audited=int(decision["audited"]), fees=cost)
 
 
 def _risk(op, p):
@@ -71,7 +59,7 @@ def _risk(op, p):
         total = Fraction(0)
         for w, mass in zip(rows, probs):
             if mass:
-                d = _resolve(w, op.decide(op.observe(w, p), p, arm))
+                d = op.decide(op.observe(w, p), p, arm)
                 reward = d["deploy"] * (w["effect"] - rational["deployment_threshold"])
                 total += mass * (reward - _cost(d, rational))
         risks[arm] = float(total)

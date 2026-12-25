@@ -34,10 +34,9 @@ def generate(seed, p):
 
 
 def observe(world, p):
-    # Only the historical report is available before the policy chooses whether
-    # to buy the audit and which source to buy. Audit and source outcomes are
-    # released through the contingent plan returned by decide.
-    return dict(history=world["history"])
+    # The packet contains potential release messages. decide reads only purchased messages.
+    return dict(history=world["history"], releases={key: world[key] for key in DURATION},
+                audit_release=world["overlap"])
 
 
 def posterior(history, p):
@@ -81,49 +80,30 @@ def best_source(rows, remaining, p):
     return source, value, fee
 
 
-def _branch(rows, remaining, p, extra_fee=0.0):
-    source, _, fee = best_source(rows, remaining, p)
-    outcomes = {
-        str(report): dict(probability=probability,
-                          deploy=2 * probability - 1 > p["deployment_threshold"])
-        for report, (_, probability) in forecast(rows, source, p).items()
-    }
-    return dict(source=source, fee=fee + extra_fee, outcomes=outcomes)
-
-
 def decide(obs, p, arm):
     rows = posterior(obs["history"], p)
-    _, value, _ = best_source(rows, p["deadline"], p)
-    remaining = p["deadline"] - p["audit_delay"]
-    groups = {overlap: [row for row in rows if row[2] == overlap] for overlap in (False, True)}
-    branches = {"unconditional": _branch(rows, p["deadline"], p)}
-    for overlap, group in groups.items():
-        if group:
-            branches[str(overlap)] = _branch(group, remaining, p, p["audit_price"])
+    source, value, fee = best_source(rows, p["deadline"], p)
     audited = False
+    remaining = p["deadline"] - p["audit_delay"]
     if arm == "priced_audit" and remaining >= min(DURATION.values()):
-        plans = {overlap: best_source(group, remaining, p)
-                 for overlap, group in groups.items() if group}
+        groups = {overlap: [row for row in rows if row[2] == overlap] for overlap in (False, True)}
+        plans = {overlap: best_source(group, remaining, p) for overlap, group in groups.items() if group}
         total = sum(row[3] for row in rows)
         audit_value = sum(sum(row[3] for row in groups[overlap]) / total * plan[1]
                           for overlap, plan in plans.items()) - p["audit_price"]
-        audited = audit_value > value + 1e-12
-    return dict(audited=audited, choices=branches)
-
-
-def resolve(world, decision, p):
-    audited = decision["audited"]
-    key = str(bool(world["overlap"])) if audited else "unconditional"
-    branch = decision["choices"][key]
-    source = branch["source"]
-    report = "None" if source == "stop" else str(bool(world[source]))
-    outcome = branch["outcomes"][report]
-    return dict(source=source, audited=audited, fee=branch["fee"],
-                probability=outcome["probability"], deploy=outcome["deploy"])
+        if audit_value > value + 1e-12:
+            audited = True
+            overlap = obs["audit_release"]
+            rows = groups[overlap]
+            source, _, fee = plans[overlap]
+            fee += p["audit_price"]
+    report = None if source == "stop" else obs["releases"][source]
+    _, probability = forecast(rows, source, p)[report]
+    return dict(source=source, audited=audited, fee=fee, probability=probability,
+                deploy=2 * probability - 1 > p["deployment_threshold"])
 
 
 def score(world, decision, p):
-    resolved = resolve(world, decision, p)
-    utility = (world["effect"] - p["deployment_threshold"]) if resolved["deploy"] else 0.0
-    return dict(score=utility - resolved["fee"],
-                recovery=(int(world["effect"] == 1) - resolved["probability"]) ** 2)
+    utility = (world["effect"] - p["deployment_threshold"]) if decision["deploy"] else 0.0
+    return dict(score=utility - decision["fee"],
+                recovery=(int(world["effect"] == 1) - decision["probability"]) ** 2)
