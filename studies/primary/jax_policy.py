@@ -37,8 +37,7 @@ def replication(rows, p, proposed):
     delay = p["deadline"] - p["audit_delay"]
     threshold = p["deployment_threshold"]
 
-    def choose(x):
-        history, audit, reuse, fresh = x
+    def choose(history):
         base = marginal_weights * jnp.where(history, history_chance, 1 - history_chance)
 
         def source(mask, remaining):
@@ -62,22 +61,31 @@ def replication(rows, p, proposed):
             jnp.where(mass[1:] > 0, mass[1:] / mass[0] * values[1:], 0.0).sum() - p["audit_price"]
         )
         purchase = (proposed and delay >= 1) & (expected > values[0] + 1e-12)
-        group = jnp.where(purchase, audit.astype(jnp.int64) + 1, 0)
-        index = indices[group]
-        answer = jnp.stack([True, reuse, fresh])[index]
-        posterior = tables[group, answer.astype(jnp.int64)]
-        cost = fees[index] + purchase * p["audit_price"]
-        return index, purchase, cost, posterior, 2 * posterior - 1 > threshold
+        branch_fees = fees[indices] + jnp.where(jnp.arange(3) == 0, 0.0, p["audit_price"])
+        return purchase, indices, branch_fees, tables
 
-    inputs = [
-        [r["history"], r["audit_release"], r["releases"]["reuse"], r["releases"]["fresh"]]
-        for r in rows
-    ]
-    result = _batch(choose, inputs)
+    histories = jnp.asarray([r["history"] for r in rows], dtype=bool)
+    audited, indices, branch_fees, tables = _batch(choose, histories)
     names = ("stop", "reuse", "fresh")
-    return [
-        dict(source=names[i], audited=paid, fee=price, probability=prob, deploy=deploy)
-        for i, paid, price, prob, deploy in zip(*result, strict=True)
-    ]
+    result = []
+    for paid, row_indices, row_fees, row_tables in zip(
+        audited, indices, branch_fees, tables, strict=True
+    ):
+        choices = {}
+        for label, group in (("unconditional", 0), ("False", 1), ("True", 2)):
+            source = names[int(row_indices[group])]
+            if source == "stop":
+                probability = float(row_tables[group][1])
+                outcomes = {"None": dict(probability=probability,
+                                         deploy=2 * probability - 1 > threshold)}
+            else:
+                outcomes = {
+                    report: dict(probability=float(row_tables[group][index]),
+                                 deploy=2 * float(row_tables[group][index]) - 1 > threshold)
+                    for report, index in (("False", 0), ("True", 1))
+                }
+            choices[label] = dict(source=source, fee=float(row_fees[group]), outcomes=outcomes)
+        result.append(dict(audited=bool(paid), choices=choices))
+    return result
 
 KERNELS = {"replication-design": replication}
