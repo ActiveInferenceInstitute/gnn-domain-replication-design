@@ -38,5 +38,6 @@ jobs:
         run: PYTHON="$(uv python find '${{ matrix.python-version }}')" sh run.sh check
       - name: Registered public ledger replay
         run: |
-          export PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          export PYTHON
           sh run.sh round verify --all
