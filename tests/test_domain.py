@@ -14,7 +14,8 @@ from tempfile import TemporaryDirectory
 from independent_scorer import decode, replay_score
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path[:0] = [str(ROOT), str(ROOT / "src")]
+from examples.checked_posterior import checked_posterior
 from experiment import encode, verify_binding
 from gnn_replication.cohorts import Observation, incidence, load_config, noise_covariance, posterior
 from gnn_replication.design import POLICIES, PublicView, affordable, best_plan
@@ -60,6 +61,32 @@ class DomainTests(unittest.TestCase):
         self.assertEqual(posterior((second, first, first, missing), config, aware=True), expected)
         with self.assertRaisesRegex(ValueError, "Conflicting observation ID"):
             posterior((first, replace(first, estimate=2.0)), config, aware=True)
+
+    def test_checked_posterior_rejects_unknown_labels(self) -> None:
+        config, first, second = self.microcase()
+        for axis in ("claim", "lab", "cohort", "context"):
+            for aware in (True, False):
+                with self.subTest(axis=axis, aware=aware):
+                    unknown = {axis: "undeclared"}
+                    missing = replace(second, estimate=None, **unknown)
+                    planned = replace(config.actions[0].study, **unknown)
+                    with self.assertRaisesRegex(ValueError, "Unknown study axis label: paper-b"):
+                        checked_posterior((first, missing), config, aware=aware)
+                    with self.assertRaisesRegex(ValueError, "Unknown study axis label"):
+                        checked_posterior((), config, aware=aware, planned=(planned,))
+
+    def test_checked_posterior_preserves_valid_plans_and_missing_results(self) -> None:
+        config, first, second = self.microcase()
+        missing = replace(second, estimate=None)
+        planned = (config.actions[0].study,)
+        for aware in (True, False):
+            with self.subTest(aware=aware):
+                expected = posterior((first,), config, aware=aware, planned=planned)
+                actual = checked_posterior((missing, first), config, aware=aware, planned=planned)
+                self.assertEqual(actual, expected)
+                current = posterior((first,), config, aware=aware)["alpha"]
+                self.assertEqual(actual["alpha"][0], current[0])
+                self.assertLess(actual["alpha"][1], current[1])
 
     def test_zero_shared_variance_recovers_diagonal(self) -> None:
         config, first, second = self.microcase(cohort_variance=0.0)
