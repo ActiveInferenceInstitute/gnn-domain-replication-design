@@ -1,4 +1,8 @@
 {
+  "baseline": {
+    "commit": "2f45037cffeec9da5fc6133dccefdc311fbabe6c",
+    "measured_at": "2027-01-01"
+  },
   "default_branch": "main",
   "repo": "ActiveInferenceInstitute/gnn-domain-replication-design",
   "schema": "aii-readiness/v1",
